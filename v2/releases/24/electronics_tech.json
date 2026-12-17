@@ -1,0 +1,971 @@
+{
+  "schemaVersion": 2,
+  "categoryId": "electronics_tech",
+  "affiliateRevision": 24,
+  "catalogRevision": 18,
+  "items": [
+    {
+      "itemId": "batteries",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "batteries-amazon-us-b00o869kje",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00O869KJE",
+          "displayName": "Amazon Basics AA Alkaline High-Performance Batteries",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics AA Alkaline High-Performance Batteries. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "batteries-target-us-86500007",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-86500007",
+          "displayName": "Energizer MAX AA Alkaline Batteries, 24-pack",
+          "offerUnitDescription": "One retail pack containing 24 single-use AA batteries; not 24 retail units.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "bluetooth-speaker",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "bluetooth-speaker-amazon-us-b0ctnwbt1z",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0CTNWBT1Z",
+          "displayName": "JBL Go 4 Ultra-Portable Waterproof Bluetooth Speaker",
+          "offerUnitDescription": "Retailer package as historically named: JBL Go 4 Ultra-Portable Waterproof Bluetooth Speaker. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "bluetooth-speaker-target-us-90786732",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90786732",
+          "displayName": "JBL Go4 Portable Bluetooth Waterproof Speaker - Black",
+          "offerUnitDescription": "Retailer package as historically named: JBL Go4 Portable Bluetooth Waterproof Speaker - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "bluetooth-speaker-target-us-94602817",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94602817",
+          "displayName": "JBL Flip 7 Portable Bluetooth Speaker, White",
+          "offerUnitDescription": "One portable speaker; charging cable and wall adapter not included.",
+          "priority": 3
+        },
+        {
+          "linkId": "smart-speaker-target-us-87740774",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87740774",
+          "displayName": "Amazon Echo Dot 5th Gen Smart Speaker with Alexa - Charcoal",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Echo Dot 5th Gen Smart Speaker with Alexa - Charcoal. Confirm the selected size and included pieces before purchase.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "cable-organizer",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "cable-organizer-target-us-89279219",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89279219",
+          "displayName": "Wrap-It 28pk Cord Holder and Desk Cord Organizer Cable Clips Black: Wire Management Clips & Cable Hooks",
+          "offerUnitDescription": "Retailer package as historically named: Wrap-It 28pk Cord Holder and Desk Cord Organizer Cable Clips Black: Wire Management Clips & Cable Hooks. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "cable-organizer-amazon-us-b0006bb9mg",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0006BB9MG",
+          "displayName": "VELCRO Brand ONE-WRAP Cable Ties, 8 x 1/2 in, Black, 25 Pack",
+          "offerUnitDescription": "One pack of 25 reusable hook-and-loop cable ties; one catalog pack.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "desk-lamp",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "desk-lamp-target-us-93420100",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93420100",
+          "displayName": "Task Table Lamp Black - Room Essentials",
+          "offerUnitDescription": "One black adjustable task lamp with a built-in, non-removable 4.5 W LED; on/off control only, not dimmable; not a multipack.",
+          "priority": 1
+        },
+        {
+          "linkId": "clip-light-target-us-94765366",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94765366",
+          "displayName": "Rechargeable Clip On Book Light",
+          "offerUnitDescription": "Retailer package as historically named: Rechargeable Clip On Book Light. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "clip-light-amazon-us-b0cbv2ygs8",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0CBV2YGS8",
+          "displayName": "Glocusent USB Rechargeable Clip-On Book Light",
+          "offerUnitDescription": "Retailer package as historically named: Glocusent USB Rechargeable Clip-On Book Light. Confirm the selected size and included pieces before purchase.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "ethernet-cable",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "ethernet-cable-target-us-94646256",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94646256",
+          "displayName": "10' Cat 6 Ethernet Cable - dealworthy",
+          "offerUnitDescription": "Retailer package as historically named: 10' Cat 6 Ethernet Cable - dealworthy. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "ethernet-cable-amazon-us-b089mgnqxf",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B089MGNQXF",
+          "displayName": "Amazon Basics RJ45 Cat 6 Ethernet Patch Cable, 10Gbps High-Speed, 250MHz, Snagless, Gold-Plated Connectors, 10 Foot, Black",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics RJ45 Cat 6 Ethernet Patch Cable, 10Gbps High-Speed, 250MHz, Snagless, Gold-Plated Connectors, 10 Foot, Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "external-hard-drive",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "external-hard-drive-amazon-us-b08gtxvg9p",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08GTXVG9P",
+          "displayName": "SanDisk 500GB Extreme Portable SSD (Old Model), USB-C",
+          "offerUnitDescription": "One 500 GB portable solid-state drive with a USB-C connection.",
+          "priority": 1
+        },
+        {
+          "linkId": "external-hard-drive-target-us-1004710384",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1004710384",
+          "displayName": "Seagate Portable 1TB External Hard Drive HDD - USB 3.0",
+          "offerUnitDescription": "Retailer package as historically named: Seagate Portable 1TB External Hard Drive HDD - USB 3.0. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "fan",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "fan-target-us-89531266",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89531266",
+          "displayName": "DREO Nomad One 36-inch Tower Fan",
+          "offerUnitDescription": "One 36-inch tower fan with remote control.",
+          "priority": 1
+        },
+        {
+          "linkId": "fan-target-us-88952614",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88952614",
+          "displayName": "IRIS USA WOOZOO Fan with Remote, Oscillating Fan, Desk Fan, Table Air Circulator, Globe Fan, Fan for Bedroom, 5 Speeds, White",
+          "offerUnitDescription": "Retailer package as historically named: IRIS USA WOOZOO Fan with Remote, Oscillating Fan, Desk Fan, Table Air Circulator, Globe Fan, Fan for Bedroom, 5 Speeds, White. Confirm the selected size and included pieces before purchase.",
+          "priority": 3
+        },
+        {
+          "linkId": "fan-target-us-89658670",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89658670",
+          "displayName": "Woozoo Compact Oscillating Fan, White",
+          "offerUnitDescription": "One compact tabletop oscillating fan.",
+          "priority": 4
+        },
+        {
+          "linkId": "fan-amazon-us-b08gddf56h",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08GDDF56H",
+          "displayName": "IRIS USA WOOZOO Air Circulator Fan with Remote - 5 Speed White",
+          "offerUnitDescription": "Retailer package as historically named: IRIS USA WOOZOO Air Circulator Fan with Remote - 5 Speed White. Confirm the selected size and included pieces before purchase.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "flashlight",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "flashlight-target-us-90116616",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90116616",
+          "displayName": "Energizer TAC 300 LED Tactical Metal Flashlight",
+          "offerUnitDescription": "Retailer package as historically named: Energizer TAC 300 LED Tactical Metal Flashlight. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "flashlight-amazon-us-b0b3s8khw2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0B3S8KHW2",
+          "displayName": "GearLight LED Flashlight S1000",
+          "offerUnitDescription": "Retailer package as historically named: GearLight LED Flashlight S1000. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "flashlight-target-us-14775749",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14775749",
+          "displayName": "Energizer Vision HD Metal 400-Lumen Flashlight",
+          "offerUnitDescription": "One metal flashlight with two AA batteries included.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "hdmi-cable",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hdmi-cable-amazon-us-b014i8ssd0",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B014I8SSD0",
+          "displayName": "Amazon Basics - HDMI 2.0 Cable 6ft",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics - HDMI 2.0 Cable 6ft. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "headphones",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "headphones-target-us-88533065",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88533065",
+          "displayName": "Sony WHCH520/B Bluetooth Wireless Headphones with Microphone - Black",
+          "offerUnitDescription": "Retailer package as historically named: Sony WHCH520/B Bluetooth Wireless Headphones with Microphone - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "headphones-target-us-88533037",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88533037",
+          "displayName": "Sony WH-CH720N Noise-Canceling Headphones, White",
+          "offerUnitDescription": "One pair of over-ear headphones; not a multipack.",
+          "priority": 2
+        },
+        {
+          "linkId": "earbuds-target-us-84826951",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-84826951",
+          "displayName": "JLab GO Air Pop TWS Bluetooth Earbuds - Black",
+          "offerUnitDescription": "Retailer package as historically named: JLab GO Air Pop TWS Bluetooth Earbuds - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 3
+        },
+        {
+          "linkId": "headphones-amazon-us-b0bs1prc4l",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0BS1PRC4L",
+          "displayName": "Sony WH-CH520 Wireless On-Ear Bluetooth Headphones with Microphone, Black",
+          "offerUnitDescription": "One pair of wireless on-ear headphones; one catalog pair.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "humidifier",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "humidifier-walmart-us-504329455",
+          "retailer": "walmart",
+          "market": "US",
+          "url": "https://www.walmart.com/ip/504329455",
+          "displayName": "Pure Enrichment MistAire Drop Humidifier, Gray, 1.3 L",
+          "offerUnitDescription": "One Pure Enrichment MistAire Drop ultrasonic cool-mist humidifier, model PEVALHUM-G, with a 1.3-liter tank. The manufacturer identifies this model as Gray; confirm the selected color because the retailer title also says White.",
+          "priority": 1
+        },
+        {
+          "linkId": "humidifier-amazon-us-b013ijptfk",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B013IJPTFK",
+          "displayName": "Pure Enrichment MistAire Ultrasonic Cool Mist Humidifier",
+          "offerUnitDescription": "Retailer package as historically named: Pure Enrichment MistAire Ultrasonic Cool Mist Humidifier. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "humidifier-target-us-86690687",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-86690687",
+          "displayName": "Levoit Dual 200S Smart Humidifier",
+          "offerUnitDescription": "One compact cool-mist humidifier; manufacturer-marketed 3-liter tank.",
+          "priority": 3
+        },
+        {
+          "linkId": "humidifier-target-us-88764397",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88764397",
+          "displayName": "Levoit Classic 300S Smart Ultrasonic Humidifier, 6L",
+          "offerUnitDescription": "One 6-liter cool-mist humidifier.",
+          "priority": 4
+        },
+        {
+          "linkId": "humidifier-target-us-94788377",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94788377",
+          "displayName": "Pure Enrichment MistAire Drop Ultrasonic Cool Mist Humidifier",
+          "offerUnitDescription": "Retailer package as historically named: Pure Enrichment MistAire Drop Ultrasonic Cool Mist Humidifier. Confirm the selected size and included pieces before purchase.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "keyboard",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "keyboard-walmart-us-5053768492",
+          "retailer": "walmart",
+          "market": "US",
+          "url": "https://www.walmart.com/ip/5053768492",
+          "displayName": "Logitech Pebble Keys 2 K380s, Tonal Graphite",
+          "offerUnitDescription": "One compact Logitech Pebble Keys 2 K380s Bluetooth keyboard, US part 920-011775, Tonal Graphite. Supports switching between up to three paired devices.",
+          "priority": 1
+        },
+        {
+          "linkId": "keyboard-amazon-us-b079jly5m5",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B079JLY5M5",
+          "displayName": "Logitech MK270 Wireless Keyboard and Mouse Combo",
+          "offerUnitDescription": "Retailer package as historically named: Logitech MK270 Wireless Keyboard and Mouse Combo. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "keyboard-target-us-93308774",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93308774",
+          "displayName": "Logitech Pebble Keys 2 K380S Bluetooth Keyboard Tonal Graphite",
+          "offerUnitDescription": "Retailer package as historically named: Logitech Pebble Keys 2 K380S Bluetooth Keyboard Tonal Graphite. Confirm the selected size and included pieces before purchase.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "label-maker",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "label-maker-target-us-14430295",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14430295",
+          "displayName": "DYMO LetraTag 100H Handheld Label Maker",
+          "offerUnitDescription": "One handheld label maker with one starter label cassette; four AA batteries are not included.",
+          "priority": 1
+        },
+        {
+          "linkId": "label-maker-amazon-us-b000ii09im",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B000II09IM",
+          "displayName": "DYMO LetraTag 100H Plus Handheld Label Maker, Silver",
+          "offerUnitDescription": "One handheld label maker with starter tape (one listing title says two tapes); one catalog label maker.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "laptop-charger",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "laptop-charger-target-us-94682235",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94682235",
+          "displayName": "Anker 65W GaN Prime 3 Port",
+          "offerUnitDescription": "Retailer package as historically named: Anker 65W GaN Prime 3 Port. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "laptop-charger-amazon-us-b09c5rg6kv",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B09C5RG6KV",
+          "displayName": "Anker 65W 3-Port Charger — 2 USB-C + 1 USB-A",
+          "offerUnitDescription": "One 65 W three-port wall charger with two USB-C ports and one USB-A port. Available output depends on the ports used.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "laptop-computer",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "laptop-computer-target-us-91122081",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91122081",
+          "displayName": "Apple MacBook Neo (A18 Pro, 2026) Laptop - 256GB, Silver",
+          "offerUnitDescription": "One 13-inch Apple MacBook Neo laptop with 256 GB of storage.",
+          "priority": 1
+        },
+        {
+          "linkId": "laptop-computer-amazon-us-b0gr6f79mt",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0GR6F79MT",
+          "displayName": "Apple 2026 MacBook Neo 13-inch, A18 Pro, 8GB, 256GB SSD, Silver",
+          "offerUnitDescription": "One new 13-inch MacBook Neo with 256 GB storage; one catalog laptop.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "laptop-stand",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "laptop-stand-amazon-us-b07d74dt3b",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07D74DT3B",
+          "displayName": "Soundance Aluminum Laptop Stand, Silver",
+          "offerUnitDescription": "One aluminum laptop stand for laptops from 10 to 15.6 inches.",
+          "priority": 1
+        },
+        {
+          "linkId": "laptop-stand-target-us-88545785",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88545785",
+          "displayName": "Lifelong Laptop Stand For Desk, Adjustable 10-17 in, Ergonomic Riser for Laptop & Macbook - Gray",
+          "offerUnitDescription": "Retailer package as historically named: Lifelong Laptop Stand For Desk, Adjustable 10-17 in, Ergonomic Riser for Laptop & Macbook - Gray. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "led-strip-lights",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "led-strip-lights-target-us-85923214",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-85923214",
+          "displayName": "GE 16' Light Strip LED Color Changing",
+          "offerUnitDescription": "Retailer package as historically named: GE 16' Light Strip LED Color Changing. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "led-strip-lights-target-us-86783743",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-86783743",
+          "displayName": "Govee RGBIC Pro 24.6-foot LED Strip Lights",
+          "offerUnitDescription": "One 24.6-foot light-strip kit; brand response lists one strip, one control box and one plug.",
+          "priority": 2
+        },
+        {
+          "linkId": "led-strip-lights-amazon-us-b08149rhyz",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08149RHYZ",
+          "displayName": "Govee RGBIC LED Strip Lights, 32.8 ft (2 x 16.4 ft), App Control",
+          "offerUnitDescription": "One kit with two 16.4 ft RGBIC strips and a controller; one catalog kit.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "microphone",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "microphone-target-us-90982109",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90982109",
+          "displayName": "Razer Seiren V3 Mini Ultra Compact USB Microphone",
+          "offerUnitDescription": "Retailer package as historically named: Razer Seiren V3 Mini Ultra Compact USB Microphone. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "microphone-amazon-us-b0ct787nlw",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0CT787NLW",
+          "displayName": "Razer Seiren V3 Mini USB Microphone, Black",
+          "offerUnitDescription": "One USB condenser microphone; one catalog microphone.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "mouse",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "mouse-amazon-us-b087z5wdj2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B087Z5WDJ2",
+          "displayName": "Logitech M510 Wireless Mouse",
+          "offerUnitDescription": "Retailer package as historically named: Logitech M510 Wireless Mouse. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "mouse-target-us-14062461",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14062461",
+          "displayName": "Logitech Wireless Optical Mouse with Nano Receiver M317 - Black",
+          "offerUnitDescription": "Retailer package as historically named: Logitech Wireless Optical Mouse with Nano Receiver M317 - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "multi-port-charger",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "multi-port-charger-target-us-1004382339",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1004382339",
+          "displayName": "iHome Slim 4-Port USB Wall Charger, AC Pro Multiport Plug Adapter, Phone Charging Block with 4 Ports",
+          "offerUnitDescription": "Retailer package as historically named: iHome Slim 4-Port USB Wall Charger, AC Pro Multiport Plug Adapter, Phone Charging Block with 4 Ports. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "multi-port-charger-amazon-us-b00p936188",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00P936188",
+          "displayName": "Anker Desktop Charger, 60W 6 Port USB Multiple Charging Hub, PowerPort 6",
+          "offerUnitDescription": "Retailer package as historically named: Anker Desktop Charger, 60W 6 Port USB Multiple Charging Hub, PowerPort 6. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "phone",
+      "itemVersion": 1,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "phone-charger",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "phone-charger-target-us-94640162",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94640162",
+          "displayName": "dealworthy 20W USB-C Charger + 10 ft Cable",
+          "offerUnitDescription": "One 20 W wall adapter and one 10 ft USB-C to USB-C cable. Check the phone connector. Lightning cable not included.",
+          "priority": 1
+        },
+        {
+          "linkId": "phone-charger-target-us-94682222",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94682222",
+          "displayName": "Anker 30W USB-C Adapter (Check for Cable)",
+          "offerUnitDescription": "One 30 W USB-C wall charger. Cable inclusion is not confirmed by this listing; check the selected package and your phone's connector.",
+          "priority": 2
+        },
+        {
+          "linkId": "phone-charger-amazon-us-b0b2mlrf93",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0B2MLRF93",
+          "displayName": "Anker Nano 3 30W USB-C (No Cable)",
+          "offerUnitDescription": "One 30 W USB-C wall adapter; no cable is included.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "portable-ac",
+      "itemVersion": 4,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "portable-charger",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "portable-charger-target-us-95012805",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-95012805",
+          "displayName": "10000mAh Power Bank with Retractable Cable - heyday White",
+          "offerUnitDescription": "One 10,000 mAh power bank with a built-in retractable USB-C cable, not a multipack.",
+          "priority": 1
+        },
+        {
+          "linkId": "portable-charger-amazon-us-b0dggksv1x",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0DGGKSV1X",
+          "displayName": "Anker Nano Power Bank 10,000mAh 45W, Built-In Retractable USB-C Cable, White",
+          "offerUnitDescription": "One 10,000 mAh power bank with built-in retractable USB-C cable; one catalog charger.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "printer",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "printer-amazon-us-b0d7js7s2p",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0D7JS7S2P",
+          "displayName": "HP Envy 6155e Wireless All-in-One Color Inkjet Printer (714L5A)",
+          "offerUnitDescription": "One new HP Envy 6155e all-in-one printer; one catalog printer.",
+          "priority": 1
+        },
+        {
+          "linkId": "printer-walmart-us-11230703883",
+          "retailer": "walmart",
+          "market": "US",
+          "url": "https://www.walmart.com/ip/11230703883",
+          "displayName": "HP Envy 6155e Wireless All-in-One Printer - 714L5A#B1H",
+          "offerUnitDescription": "One HP Envy 6155e wireless all-in-one printer, US model 714L5A#B1H; not a multipack. Optional ink-service enrollment and promotional eligibility are separate.",
+          "priority": 2
+        },
+        {
+          "linkId": "printer-target-us-92146006",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92146006",
+          "displayName": "HP Envy 6155e Wireless All-in-One Color Printer Scanner Copier",
+          "offerUnitDescription": "Retailer package as historically named: HP Envy 6155e Wireless All-in-One Color Printer Scanner Copier. Confirm the selected size and included pieces before purchase.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "printer-paper",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "printer-paper-amazon-us-b01fv0f8h8",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01FV0F8H8",
+          "displayName": "Amazon Basics Multipurpose Copy Paper, 8.5 x 11, 20 lb, 1 Ream (500 Sheets)",
+          "offerUnitDescription": "One ream of 500 letter-size sheets (20 lb, 92 bright).",
+          "priority": 1
+        },
+        {
+          "linkId": "printer-paper-target-us-13721142",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13721142",
+          "displayName": "HP Office Paper 500-ct., 8.5 x 11 Inch Letter Size",
+          "offerUnitDescription": "Retailer package as historically named: HP Office Paper 500-ct., 8.5 x 11 Inch Letter Size. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "printer-paper-target-us-75001545",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-75001545",
+          "displayName": "up&up Letter Printer Paper, White, 500 Sheets",
+          "offerUnitDescription": "One ream of 500 US Letter 8.5 x 11-inch sheets; 20 lb, 92 brightness.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "streaming-device",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "streaming-device-target-us-94570937",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94570937",
+          "displayName": "Roku Streaming Stick Plus 2025 4K and HDR Streaming Device with Voice Remote",
+          "offerUnitDescription": "Retailer package as historically named: Roku Streaming Stick Plus 2025 4K and HDR Streaming Device with Voice Remote. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "streaming-device-amazon-us-b0dxy833hv",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0DXY833HV",
+          "displayName": "Roku Streaming Stick Plus (2025) 4K HDR with Voice Remote",
+          "offerUnitDescription": "One streaming stick with voice remote; one catalog device.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "string-lights",
+      "itemVersion": 2,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "string-lights-target-us-90449043",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90449043",
+          "displayName": "20ct LED Outdoor Globe String Lights - Room Essentials",
+          "offerUnitDescription": "One 16.8 ft plug-in strand of 20 LED globe lights, not a multipack.",
+          "priority": 1
+        },
+        {
+          "linkId": "string-lights-amazon-us-b07fslwprb",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07FSLWPRB",
+          "displayName": "Twinkle Star 100 LED Plug-In String Lights, 33 ft, Warm White",
+          "offerUnitDescription": "One 33 ft plug-in strand of 100 LEDs with a low-voltage adapter; one catalog strand.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "surge-protector",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "surge-protector-amazon-us-b00tp1c51m",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00TP1C51M",
+          "displayName": "Amazon Basics 6-Outlet Surge Protector Power Strip, 790 Joules, 6ft Cord, Black",
+          "offerUnitDescription": "One 6-outlet surge protector power strip with a 6 ft cord.",
+          "priority": 1
+        },
+        {
+          "linkId": "surge-protector-target-us-94328531",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94328531",
+          "displayName": "heyday 6 Outlet Surge Protector 6 ft Cord - Black",
+          "offerUnitDescription": "Retailer package as historically named: heyday 6 Outlet Surge Protector 6 ft Cord - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "tablet",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "tablet-target-us-85966318",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-85966318",
+          "displayName": "Apple iPad A16 11-inch Wi-Fi 128GB 2025 11th generation - Blue",
+          "offerUnitDescription": "Retailer package as historically named: Apple iPad A16 11-inch Wi-Fi 128GB 2025 11th generation - Blue. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "tablet-amazon-us-b0dz77d5hl",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0DZ77D5HL",
+          "displayName": "Apple iPad 11-inch (A16), Wi-Fi, 128GB, Silver",
+          "offerUnitDescription": "One 11-inch Wi-Fi iPad with 128 GB storage; one catalog tablet.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "tv-monitor",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "tv-monitor-amazon-us-b0fhkdc59f",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0FHKDC59F",
+          "displayName": "LG 24U411A-B 24-inch Full HD IPS 120 Hz HDR10 Monitor",
+          "offerUnitDescription": "One Black LG 24U411A-B.AUSQ monitor, 24-inch class Full HD IPS display with 120 Hz and HDR10, including an HDMI cable and power cable.",
+          "priority": 1
+        },
+        {
+          "linkId": "tv-monitor-target-us-94904131",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94904131",
+          "displayName": "LG 24U411A-B 24 inch IPS FHD 120Hz HDR10 Monitor",
+          "offerUnitDescription": "Retailer package as historically named: LG 24U411A-B 24 inch IPS FHD 120Hz HDR10 Monitor. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "usb-flash-drive",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "usb-flash-drive-amazon-us-b015ch1pju",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B015CH1PJU",
+          "displayName": "SanDisk 128GB Ultra Flair USB 3.0 Flash Drive",
+          "offerUnitDescription": "One 128 GB USB-A flash drive.",
+          "priority": 1
+        },
+        {
+          "linkId": "usb-flash-drive-target-us-76438229",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-76438229",
+          "displayName": "Memorex 128GB USB 3.1 - Black",
+          "offerUnitDescription": "Retailer package as historically named: Memorex 128GB USB 3.1 - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "usb-hub",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "usb-hub-amazon-us-b07l32b9c2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07L32B9C2",
+          "displayName": "Anker 4-Port USB 3.0 Data Hub — USB-A Host",
+          "offerUnitDescription": "One four-port USB 3.0 data hub with a USB-A host connection and four USB-A ports. Intended for data transfer, not device charging.",
+          "priority": 1
+        },
+        {
+          "linkId": "usb-hub-target-us-94646260",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94646260",
+          "displayName": "Elevated USB Hub - heyday Fluted Peri-Blue",
+          "offerUnitDescription": "Retailer package as historically named: Elevated USB Hub - heyday Fluted Peri-Blue. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "webcam",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "webcam-amazon-us-b085tff7m1",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B085TFF7M1",
+          "displayName": "Logitech C920x HD Pro Webcam",
+          "offerUnitDescription": "Retailer package as historically named: Logitech C920x HD Pro Webcam. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "webcam-target-us-89130220",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89130220",
+          "displayName": "Logitech Brio 100 1080p Webcam - Black",
+          "offerUnitDescription": "Retailer package as historically named: Logitech Brio 100 1080p Webcam - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "wireless-charger",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "wireless-charger-target-us-81039042",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81039042",
+          "displayName": "Anker PowerWave II 15W Qi Wireless Charging Pad with Wall Charger - Black",
+          "offerUnitDescription": "Retailer package as historically named: Anker PowerWave II 15W Qi Wireless Charging Pad with Wall Charger - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    }
+  ]
+}

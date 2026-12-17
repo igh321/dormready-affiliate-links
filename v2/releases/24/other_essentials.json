@@ -1,0 +1,1247 @@
+{
+  "schemaVersion": 2,
+  "categoryId": "other_essentials",
+  "affiliateRevision": 24,
+  "catalogRevision": 18,
+  "items": [
+    {
+      "itemId": "air-freshener",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "air-freshener-target-us-76162006",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-76162006",
+          "displayName": "Febreze Odor-Eliminating Small Spaces Air Freshener - Linen & Sky - 1ct",
+          "offerUnitDescription": "Retailer package as historically named: Febreze Odor-Eliminating Small Spaces Air Freshener - Linen & Sky - 1ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "air-freshener-target-us-13043814",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13043814",
+          "displayName": "Febreze Air Mist Linen & Sky - 8.1 oz",
+          "offerUnitDescription": "One 8.1 oz air-freshener spray, not a multipack.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "all-purpose-cleaner",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "all-purpose-cleaner-amazon-us-b0013frrmk",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0013FRRMK",
+          "displayName": "Method All-Purpose Cleaner Spray, French Lavender, 28 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: Method All-Purpose Cleaner Spray, French Lavender, 28 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "all-purpose-cleaner-target-us-14779340",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14779340",
+          "displayName": "Mrs. Meyer's Clean Day Lavender Multi-Surface Everyday Cleaner - 16 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: Mrs. Meyer's Clean Day Lavender Multi-Surface Everyday Cleaner - 16 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "all-purpose-cleaner-target-us-13315328",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13315328",
+          "displayName": "Mrs. Meyer's Clean Day Lemon Verbena Multi-Surface Cleaner - 16 fl oz",
+          "offerUnitDescription": "One 16 fl oz ready-to-use spray bottle.",
+          "priority": 3
+        },
+        {
+          "linkId": "all-purpose-cleaner-target-us-13532715",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13532715",
+          "displayName": "Method Pink Grapefruit All-Purpose Surface Spray - 28 fl oz",
+          "offerUnitDescription": "One 28 fl oz ready-to-use spray bottle.",
+          "priority": 4
+        },
+        {
+          "linkId": "all-purpose-cleaner-target-us-75663178",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-75663178",
+          "displayName": "Everspring Lemon & Mint All-Purpose Cleaner - 28 fl oz",
+          "offerUnitDescription": "One 28 fl oz all-purpose cleaner spray bottle.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "bank-info",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "basic-tools",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "basic-tools-target-us-94408472",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94408472",
+          "displayName": "Greenworks 40pc Household Tool Kit",
+          "offerUnitDescription": "Retailer package as historically named: Greenworks 40pc Household Tool Kit. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "basic-tools-amazon-us-b08bhkll9m",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08BHKLL9M",
+          "displayName": "CARTMAN 148-Piece General Household Hand Tool Kit, Blue",
+          "offerUnitDescription": "Retailer package as historically named: CARTMAN 148-Piece General Household Hand Tool Kit, Blue. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "basketball",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "basketball-target-us-82153660",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-82153660",
+          "displayName": "Wilson NBA 29.5\" Basketball",
+          "offerUnitDescription": "Retailer package as historically named: Wilson NBA 29.5\" Basketball. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "basketball-amazon-us-b0009kf59w",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0009KF59W",
+          "displayName": "WILSON NCAA Final Four Basketball - Size 6 28.5 in",
+          "offerUnitDescription": "Retailer package as historically named: WILSON NCAA Final Four Basketball - Size 6 28.5 in. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "bike",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "bike-target-us-94584721",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94584721",
+          "displayName": "Huffy Good Vibrations 24-Inch Cruiser Bike, Mint",
+          "offerUnitDescription": "One single-speed adult cruiser bicycle with 24-inch wheels. Assembly required.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "bike-helmet",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "bike-helmet-target-us-92653363",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92653363",
+          "displayName": "Bell Granite MIPS Adult Bike Helmet, Cream",
+          "offerUnitDescription": "One cream adult cycling helmet for a head circumference of 54 to 61 cm.",
+          "priority": 1
+        },
+        {
+          "linkId": "bike-helmet-amazon-us-b00012m5ms",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00012M5MS",
+          "displayName": "Schwinn Thrasher Adult Bike Helmet, Carbon",
+          "offerUnitDescription": "One adult bicycle helmet; selected color Carbon; listed fit 58–62 cm.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "bike-lights",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "bike-lights-target-us-1010731204",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1010731204",
+          "displayName": "Schwinn Intensa Front and Rear Bike Light Set",
+          "offerUnitDescription": "One set with a 100-lumen USB-rechargeable front light and a 7-lumen battery-powered rear light.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "bike-lock",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "bike-lock-target-us-54288060",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-54288060",
+          "displayName": "Master Lock 7.25-Inch Keyed U-Lock with Cable",
+          "offerUnitDescription": "One black steel U-lock with two keys, a looped cable and a carrier bracket.",
+          "priority": 1
+        },
+        {
+          "linkId": "bike-lock-amazon-us-b08fyvwjc9",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08FYVWJC9",
+          "displayName": "Master Lock 8385D 7-1/4 in Keyed U-Lock with 4 ft Looped Cable",
+          "offerUnitDescription": "One keyed U-lock with two keys and a 4 ft looped cable; one catalog lock.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "birth-certificate",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "board-games",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "board-games-target-us-94111185",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94111185",
+          "displayName": "Czech Games Edition Codenames Game",
+          "offerUnitDescription": "Retailer package as historically named: Czech Games Edition Codenames Game. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "board-games-target-us-17070411",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-17070411",
+          "displayName": "Mattel UNO Original Card Game",
+          "offerUnitDescription": "One complete UNO game with instructions; listing disagrees on 108 versus 112 cards.",
+          "priority": 2
+        },
+        {
+          "linkId": "board-games-target-us-79605686",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-79605686",
+          "displayName": "Taco Cat Goat Cheese Pizza — Original Card Game",
+          "offerUnitDescription": "One complete original card game with cards and instructions; not an expansion or oversized edition.",
+          "priority": 3
+        },
+        {
+          "linkId": "deck-of-cards-target-us-13331335",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13331335",
+          "displayName": "Bicycle Standard Playing Cards 1pk",
+          "offerUnitDescription": "Retailer package as historically named: Bicycle Standard Playing Cards 1pk. Confirm the selected size and included pieces before purchase.",
+          "priority": 4
+        },
+        {
+          "linkId": "deck-of-cards-amazon-us-b09sdksxlz",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B09SDKSXLZ",
+          "displayName": "Bicycle Rider Back Playing Cards - Red and Blue 2 Pack",
+          "offerUnitDescription": "Retailer package as historically named: Bicycle Rider Back Playing Cards - Red and Blue 2 Pack. Confirm the selected size and included pieces before purchase.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "books",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "broom-dustpan",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "broom-dustpan-target-us-90377855",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90377855",
+          "displayName": "Angle Floor Broom with Clip-on Dust Pan Set - up&up",
+          "offerUnitDescription": "Retailer package as historically named: Angle Floor Broom with Clip-on Dust Pan Set - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "broom-dustpan-amazon-us-b00940duf4",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00940DUF4",
+          "displayName": "OXO Good Grips Dustpan and Brush Set",
+          "offerUnitDescription": "Retailer package as historically named: OXO Good Grips Dustpan and Brush Set. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "broom-dustpan-target-us-81525733",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81525733",
+          "displayName": "O-Cedar PowerCorner Pet Pro assembled broom and step-on dustpan",
+          "offerUnitDescription": "One full-height broom plus one step-on dustpan. This is a 54.7-inch-high alternative, not the catalog small/mini broom.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "car-emergency-kit",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "car-emergency-kit-target-us-75571634",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-75571634",
+          "displayName": "Deluxe Safety Kit Black - Justin Case: Auto Emergency Preparedness with Jumper Cables & Camping Essentials",
+          "offerUnitDescription": "Retailer package as historically named: Deluxe Safety Kit Black - Justin Case: Auto Emergency Preparedness with Jumper Cables & Camping Essentials. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "car-keys",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "car-registration",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "cash",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "cleaning-cloths",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "cleaning-cloths-amazon-us-b07hrcddl1",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07HRCDDL1",
+          "displayName": "MR.SIGA Microfiber Cleaning Cloths, 12 Pack, 12.6 x 12.6 inch",
+          "offerUnitDescription": "Retailer package as historically named: MR.SIGA Microfiber Cleaning Cloths, 12 Pack, 12.6 x 12.6 inch. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "cleaning-cloths-target-us-87485767",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87485767",
+          "displayName": "Bona Reusable Microfiber Cleaning Cloths - 4 count",
+          "offerUnitDescription": "One set of four cloths, labeled for kitchen, bathroom, glass/stainless steel, and wood.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "cleaning-gloves",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "cleaning-gloves-target-us-90377905",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90377905",
+          "displayName": "up&up Latex-Free Reusable Cleaning Gloves, Large",
+          "offerUnitDescription": "One matched pair of large latex-free vinyl cleaning gloves.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "controllers",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "controllers-target-us-95001191",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-95001191",
+          "displayName": "PowerA Wireless for Switch & Switch 2",
+          "offerUnitDescription": "One wireless controller with a 10 ft USB-C charging cable. Compatible with Switch, OLED, Lite and Switch 2.",
+          "priority": 1
+        },
+        {
+          "linkId": "controllers-target-us-81874852",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81874852",
+          "displayName": "Xbox Series X|S Wireless Controller - Carbon Black: USB-C, Bluetooth Compatible",
+          "offerUnitDescription": "Retailer package as historically named: Xbox Series X|S Wireless Controller - Carbon Black: USB-C, Bluetooth Compatible. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "credit-card",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "debit-card",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "disinfecting-wipes",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "disinfecting-wipes-target-us-94310243",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90283219",
+          "displayName": "up&up Fresh All-Purpose Disinfecting Wipes, 35 ct",
+          "offerUnitDescription": "One 35-wipe container in Fresh scent. The reviewed selection is the 35 ct package.",
+          "priority": 1
+        },
+        {
+          "linkId": "disinfecting-wipes-target-us-53133307",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-53133307",
+          "displayName": "Clorox Fresh Scent Cleaning & Disinfecting Wipes - 75 count",
+          "offerUnitDescription": "One 75-wipe retail pack; soft-pack/canister format remains unresolved. Do not count it as a confirmed catalog canister.",
+          "priority": 2
+        },
+        {
+          "linkId": "disinfecting-wipes-target-us-87567811",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87567811",
+          "displayName": "Lysol Crisp Linen Disinfecting Wipes - 80 count",
+          "offerUnitDescription": "One canister containing 80 disinfecting wipes.",
+          "priority": 3
+        },
+        {
+          "linkId": "disinfecting-wipes-amazon-us-b00flfigf0",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00FLFIGF0",
+          "displayName": "Lysol Disinfecting Wipes, Crisp Linen, 80 Count Canister",
+          "offerUnitDescription": "One 80-wipe canister; one catalog canister (buy two for the default quantity).",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "drivers-license",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "duct-tape",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "duct-tape-target-us-78264352",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-78264352",
+          "displayName": "Duck 45yd Max Strength Duct Tape Silver",
+          "offerUnitDescription": "Retailer package as historically named: Duck 45yd Max Strength Duct Tape Silver. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "duct-tape-amazon-us-b002tol40a",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B002TOL40A",
+          "displayName": "Duck Brand Color Duct Tape, Black, Single Roll",
+          "offerUnitDescription": "Retailer package as historically named: Duck Brand Color Duct Tape, Black, Single Roll. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "duct-tape-target-us-12731492",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-12731492",
+          "displayName": "Gorilla Black Duct Tape - 1.88 in x 10 yd",
+          "offerUnitDescription": "One 1.88-inch-wide, 10-yard roll.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "emergency-contacts",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "financial-aid",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "football-soccer",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "football-soccer-amazon-us-b000l2dslk",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B000L2DSLK",
+          "displayName": "Wilson Traditional Soccer Ball - Size 5",
+          "offerUnitDescription": "Retailer package as historically named: Wilson Traditional Soccer Ball - Size 5. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "football-soccer-target-us-95114263",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-95114263",
+          "displayName": "Wilson NFL All Pro Official Football, Brown",
+          "offerUnitDescription": "One official-size American football with a composite cover.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "frisbee",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "frisbee-amazon-us-b002qsiuug",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B002QSIUUG",
+          "displayName": "Discraft Ultra-Star 175G Ultimate Disc - White",
+          "offerUnitDescription": "Retailer package as historically named: Discraft Ultra-Star 175G Ultimate Disc - White. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "frisbee-target-us-94733122",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94733122",
+          "displayName": "Frisbee Flying Disc - Sun Squad",
+          "offerUnitDescription": "Retailer package as historically named: Frisbee Flying Disc - Sun Squad. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "gaming-console",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "gaming-console-target-us-94693225",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94693225",
+          "displayName": "Nintendo Switch 2 Console",
+          "offerUnitDescription": "Retailer package as historically named: Nintendo Switch 2 Console. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "gaming-console-amazon-us-b098rl6sbj",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B098RL6SBJ",
+          "displayName": "Nintendo Switch OLED Model with Neon Red and Neon Blue Joy-Con",
+          "offerUnitDescription": "Retailer package as historically named: Nintendo Switch OLED Model with Neon Red and Neon Blue Joy-Con. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "glass-cleaner",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "glass-cleaner-target-us-90377910",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90377910",
+          "displayName": "Glass Cleaner Spray Unscented Streak-Free - 32 fl oz - up&up",
+          "offerUnitDescription": "Retailer package as historically named: Glass Cleaner Spray Unscented Streak-Free - 32 fl oz - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "glass-cleaner-amazon-us-b0cf3bdbl2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0CF3BDBL2",
+          "displayName": "Windex Glass and Window Cleaner Spray Bottle - Original Blue 23 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: Windex Glass and Window Cleaner Spray Bottle - Original Blue 23 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "glass-cleaner-target-us-13933228",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13933228",
+          "displayName": "Sprayway Ammonia-Free Glass Cleaner - 19 oz",
+          "offerUnitDescription": "One 19 oz aerosol can.",
+          "priority": 3
+        },
+        {
+          "linkId": "glass-cleaner-target-us-13966449",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13966449",
+          "displayName": "Method Mint Glass Cleaner - 28 fl oz",
+          "offerUnitDescription": "One 28 fl oz glass-cleaner spray bottle.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "hand-vacuum",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hand-vacuum-amazon-us-b006lxojc0",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B006LXOJC0",
+          "displayName": "BLACK+DECKER dustbuster AdvancedClean Cordless Handheld Vacuum CHV1410L",
+          "offerUnitDescription": "Retailer package as historically named: BLACK+DECKER dustbuster AdvancedClean Cordless Handheld Vacuum CHV1410L. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "hand-vacuum-target-us-93810812",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93810812",
+          "displayName": "Karcher CVH 2 Cordless Hand Vacuum, Bagless, Handheld Vacuum with Crevice Tool",
+          "offerUnitDescription": "Retailer package as historically named: Karcher CVH 2 Cordless Hand Vacuum, Bagless, Handheld Vacuum with Crevice Tool. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "health-insurance",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "ice-scraper",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "ice-scraper-target-us-1010089519",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1010089519",
+          "displayName": "Snow Joe 45\" Multi-Purpose Ice Scraper and Extendable Snow Brush, SJEG-SB45S",
+          "offerUnitDescription": "Retailer package as historically named: Snow Joe 45\" Multi-Purpose Ice Scraper and Extendable Snow Brush, SJEG-SB45S. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "ice-scraper-target-us-14773658",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14773658",
+          "displayName": "Emsco Bigfoot 60-inch Telescoping Snowbrush and Ice Scraper",
+          "offerUnitDescription": "One combined snowbrush/ice scraper with telescoping handle extending to 60 inches.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "jump-rope",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "jump-rope-target-us-90364308",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90364308",
+          "displayName": "2\" Weighted Jump Rope - Black - All In Motion",
+          "offerUnitDescription": "Retailer package as historically named: 2\" Weighted Jump Rope - Black - All In Motion. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "jump-rope-amazon-us-b07p2f2yht",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07P2F2YHT",
+          "displayName": "DEGOL Skipping Rope with Ball Bearings",
+          "offerUnitDescription": "Retailer package as historically named: DEGOL Skipping Rope with Ball Bearings. Confirm the selected size and included pieces before purchase.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "jumper-cables",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "jumper-cables-target-us-87710913",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87710913",
+          "displayName": "Justin Case 16ft Smart Booster Cable: 6 AWG Jumper Cables, 225 Amps, 3000 Peak Power, 1 Year Warranty",
+          "offerUnitDescription": "Retailer package as historically named: Justin Case 16ft Smart Booster Cable: 6 AWG Jumper Cables, 225 Amps, 3000 Peak Power, 1 Year Warranty. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "kindle",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "kindle-amazon-us-b0cfpjyx7p",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0CFPJYX7P",
+          "displayName": "Amazon Kindle Paperwhite 16GB, 12th Generation, Black",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Kindle Paperwhite 16GB, 12th Generation, Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "kindle-target-us-91563138",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91563138",
+          "displayName": "Amazon Kindle Paperwhite (2024) - Black",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Kindle Paperwhite (2024) - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "musical-instrument",
+      "itemVersion": 4,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "parking-permit",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "passport",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "picnic-blanket",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "picnic-blanket-target-us-1002727538",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1002727538",
+          "displayName": "SCUDDLES Picnic Blanket Extra Large 3-Layer Waterproof Carry Strap - SCPRGM",
+          "offerUnitDescription": "Retailer package as historically named: SCUDDLES Picnic Blanket Extra Large 3-Layer Waterproof Carry Strap - SCPRGM. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "picnic-blanket-amazon-us-b07d39w1jv",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07D39W1JV",
+          "displayName": "scuddles Extra Large 3-Layer Waterproof Picnic Blanket, about 60 x 80 in, Blue",
+          "offerUnitDescription": "One picnic blanket with carry strap; one catalog blanket.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "public-transit-pass",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "renters-insurance",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "resistance-bands",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "resistance-bands-target-us-93149338",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93149338",
+          "displayName": "THERABAND Resistance Band Set, 5 FT, Beginner, Yellow/Red/Green, 3 Pack, Fitness",
+          "offerUnitDescription": "Retailer package as historically named: THERABAND Resistance Band Set, 5 FT, Beginner, Yellow/Red/Green, 3 Pack, Fitness. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "resistance-bands-target-us-90364291",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90364291",
+          "displayName": "All In Motion Fabric Round Hip Band Set — 3 Bands",
+          "offerUnitDescription": "One set of three fabric hip-loop bands (light, medium and heavy resistance), plus one carrying pouch.",
+          "priority": 2
+        },
+        {
+          "linkId": "resistance-bands-amazon-us-b000lx4kra",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B000LX4KRA",
+          "displayName": "THERABAND Resistance Band Set, Beginner, Yellow/Red/Green, 3 Bands",
+          "offerUnitDescription": "One set of three 5 ft bands (yellow, red, green); one catalog set.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "scooter",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "shower-cleaner",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "shower-cleaner-target-us-15086656",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-15086656",
+          "displayName": "Scrubbing Bubbles Mega Bathroom Shower Cleaner Foam Disinfectant Spray - Rainshower - 32 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: Scrubbing Bubbles Mega Bathroom Shower Cleaner Foam Disinfectant Spray - Rainshower - 32 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "shower-cleaner-amazon-us-b018ffhr98",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B018FFHR98",
+          "displayName": "Scrubbing Bubbles Mega Bathroom and Shower Foamer Aerosol, Rainshower, 20 oz, Pack of 2",
+          "offerUnitDescription": "Retailer package as historically named: Scrubbing Bubbles Mega Bathroom and Shower Foamer Aerosol, Rainshower, 20 oz, Pack of 2. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "shower-cleaner-target-us-11215618",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-11215618",
+          "displayName": "Method Eucalyptus Mint Bathroom Tub + Tile Cleaner - 28 fl oz",
+          "offerUnitDescription": "One 28 fl oz bathroom-cleaner spray bottle.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "skateboard",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "skateboard-amazon-us-b08xtcks3r",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08XTCKS3R",
+          "displayName": "Retrospec Quip 27-inch Plastic Cruiser Skateboard, Black",
+          "offerUnitDescription": "One complete 27-inch cruiser skateboard; one catalog board.",
+          "priority": 1
+        },
+        {
+          "linkId": "skateboard-target-us-94928961",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94928961",
+          "displayName": "Quiksilver 32\" Fishtail Cruiser Skateboard - Green Fade",
+          "offerUnitDescription": "One complete 32 in cruiser skateboard, not a multipack.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "social-security",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "sports-equipment",
+      "itemVersion": 4,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "student-id",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "swiffer",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "swiffer-target-us-93813779",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93813779",
+          "displayName": "Swiffer Sweep & Mop Deluxe Starter Kit",
+          "offerUnitDescription": "Retailer package as historically named: Swiffer Sweep & Mop Deluxe Starter Kit. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "swiffer-amazon-us-b07yqdh1n1",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07YQDH1N1",
+          "displayName": "Swiffer Sweeper 2-in-1 Mops for Floor Cleaning Starter Kit, 20 Piece Set",
+          "offerUnitDescription": "Retailer package as historically named: Swiffer Sweeper 2-in-1 Mops for Floor Cleaning Starter Kit, 20 Piece Set. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "tape-measure",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "tape-measure-amazon-us-b00002x2gk",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00002X2GK",
+          "displayName": "STANLEY PowerLock 12 ft Tape Measure (33-212)",
+          "offerUnitDescription": "One 12 ft tape measure; one catalog tape measure.",
+          "priority": 1
+        },
+        {
+          "linkId": "tape-measure-walmart-us-16003302486",
+          "retailer": "walmart",
+          "market": "US",
+          "url": "https://www.walmart.com/ip/16003302486",
+          "displayName": "Hyper Tough 12-Foot Tape Measure",
+          "offerUnitDescription": "One retractable 12-foot tape measure with a nylon-coated blade.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "tire-pump",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "tire-pump-target-us-91864917",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91864917",
+          "displayName": "Bell Zephyr 250 Bicycle Foot Pump",
+          "offerUnitDescription": "One compact foot-operated bicycle pump with a gauge, ball needle and inflation cone.",
+          "priority": 1
+        },
+        {
+          "linkId": "tire-pump-amazon-us-b0771ldtxs",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0771LDTXS",
+          "displayName": "Schwinn Air Center Plus Floor Pump with Gauge, Presta/Schrader, 120 PSI",
+          "offerUnitDescription": "One floor pump with gauge and dual valve head; one catalog pump.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "toilet-brush",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "toilet-brush-target-us-85239779",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-85239779",
+          "displayName": "Toilet Brush White - Room Essentials",
+          "offerUnitDescription": "Retailer package as historically named: Toilet Brush White - Room Essentials. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "toilet-brush-amazon-us-b00kyyn2um",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00KYYN2UM",
+          "displayName": "Libman Premium Angled Toilet Bowl Brush and Caddy, White (01022)",
+          "offerUnitDescription": "One toilet brush with caddy; one catalog toilet brush.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "toilet-cleaner",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "toilet-cleaner-amazon-us-b00371vm0q",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00371VM0Q",
+          "displayName": "Lysol Toilet Bowl Cleaner Max Strength Clinging Gel, 24 oz, Pack of 2",
+          "offerUnitDescription": "Retailer package as historically named: Lysol Toilet Bowl Cleaner Max Strength Clinging Gel, 24 oz, Pack of 2. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "toilet-cleaner-target-us-90283212",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90283212",
+          "displayName": "Toilet Bowl Cleaner - 24oz/2pk - up&up",
+          "offerUnitDescription": "Retailer package as historically named: Toilet Bowl Cleaner - 24oz/2pk - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "toilet-cleaner-target-us-15804793",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-15804793",
+          "displayName": "Clorox Clinging Bleach Gel Toilet Bowl Cleaner — Ocean Mist, 24 fl oz",
+          "offerUnitDescription": "One 24 fl oz toilet-bowl cleaner bottle; not the two-bottle variant.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "toilet-paper",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "toilet-paper-target-us-52238648",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52238648",
+          "displayName": "Charmin Ultra Soft Toilet Paper - 12 Mega XL Rolls",
+          "offerUnitDescription": "Retailer package as historically named: Charmin Ultra Soft Toilet Paper - 12 Mega XL Rolls. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "toilet-paper-amazon-us-b0cm4nxmv2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0CM4NXMV2",
+          "displayName": "Cottonelle Ultra Clean Toilet Paper, 24 Family Mega Rolls",
+          "offerUnitDescription": "Retailer package as historically named: Cottonelle Ultra Clean Toilet Paper, 24 Family Mega Rolls. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "toilet-paper-target-us-52409883",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52409883",
+          "displayName": "Cottonelle Ultra Clean Strong Toilet Paper — 6 Mega Rolls",
+          "offerUnitDescription": "One retail pack of six physical Mega Rolls, 284 one-ply sheets per roll; equivalent-roll advertising is not a physical roll count.",
+          "priority": 3
+        },
+        {
+          "linkId": "toilet-paper-target-us-89981692",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89981692",
+          "displayName": "Angel Soft Toilet Paper — 6 Mega Rolls",
+          "offerUnitDescription": "One retail pack of six physical Mega Rolls, 320 two-ply sheets per roll; not 24 physical rolls.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "toilet-plunger",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "toilet-plunger-target-us-94858322",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94858322",
+          "displayName": "Dealworthy Toilet Plunger, White",
+          "offerUnitDescription": "One white toilet plunger, 18.39 inches tall.",
+          "priority": 1
+        },
+        {
+          "linkId": "toilet-plunger-amazon-us-b00p7vw2h6",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00P7VW2H6",
+          "displayName": "Clorox Toilet Plunger with Hideaway Holder Caddy, White",
+          "offerUnitDescription": "One flange toilet plunger with a hideaway holder; one catalog plunger.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "trash-bags",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "trash-bags-target-us-94644446",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94644446",
+          "displayName": "UltraStretch Drawstring Small Trash Bags - Unscented - 4 Gallon - 40ct - up&up",
+          "offerUnitDescription": "Retailer package as historically named: UltraStretch Drawstring Small Trash Bags - Unscented - 4 Gallon - 40ct - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "trash-bags-amazon-us-b0889z47x3",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0889Z47X3",
+          "displayName": "Glad ForceFlex Protection Series Tall Trash Bags, 13 Gal, Gain Original with Febreze, 110 Count",
+          "offerUnitDescription": "Retailer package as historically named: Glad ForceFlex Protection Series Tall Trash Bags, 13 Gal, Gain Original with Febreze, 110 Count. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "umbrella",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "umbrella-amazon-us-b0160hyb8s",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0160HYB8S",
+          "displayName": "Repel Windproof Travel Umbrella",
+          "offerUnitDescription": "Retailer package as historically named: Repel Windproof Travel Umbrella. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "umbrella-target-us-84300866",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-84300866",
+          "displayName": "ShedRain Auto Open Auto Close Compact Umbrella - Black",
+          "offerUnitDescription": "Retailer package as historically named: ShedRain Auto Open Auto Close Compact Umbrella - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "umbrella-target-us-84300873",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-84300873",
+          "displayName": "ShedRain VORTEX Auto Open/Close Compact Umbrella — Black",
+          "offerUnitDescription": "One umbrella; 47-inch open span and approximately 11.25-inch closed length.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "vaccination-records",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "wallet-cardholder",
+      "itemVersion": 1,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "yoga-mat",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "yoga-mat-target-us-88167554",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88167554",
+          "displayName": "Gaiam Premium 6mm Yoga Mat — Black Midnight Mandala",
+          "offerUnitDescription": "One PVC yoga mat, 68 x 24 inches and 6 mm thick. A carrying strap is not established as included.",
+          "priority": 1
+        },
+        {
+          "linkId": "yoga-mat-amazon-us-b00fo9zryq",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00FO9ZRYQ",
+          "displayName": "Fitvids 1/2-inch Exercise Yoga Mat with Carrying Strap",
+          "offerUnitDescription": "One half-inch exercise mat with carrying strap; selected color Red.",
+          "priority": 2
+        },
+        {
+          "linkId": "yoga-mat-target-us-52613390",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52613390",
+          "displayName": "Gaiam Reversible Yoga Mat - 6mm",
+          "offerUnitDescription": "Retailer package as historically named: Gaiam Reversible Yoga Mat - 6mm. Confirm the selected size and included pieces before purchase.",
+          "priority": 3
+        }
+      ]
+    }
+  ]
+}

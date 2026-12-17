@@ -1,0 +1,992 @@
+{
+  "schemaVersion": 2,
+  "categoryId": "school_supplies",
+  "affiliateRevision": 24,
+  "catalogRevision": 18,
+  "items": [
+    {
+      "itemId": "backpack",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "backpack-amazon-us-b06xztz7gb",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B06XZTZ7GB",
+          "displayName": "MATEIN Travel Laptop Backpack, Grey",
+          "offerUnitDescription": "Retailer package as historically named: MATEIN Travel Laptop Backpack, Grey. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "backpack-target-us-94884010",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94884010",
+          "displayName": "All in Motion 26-Liter Lifestyle Backpack, Black",
+          "offerUnitDescription": "One black 26-liter backpack with a padded laptop pocket for devices up to 16 inches.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "binder-clips",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "binder-clips-target-us-54190155",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-54190155",
+          "displayName": "12ct Large Binder Clips - up&up",
+          "offerUnitDescription": "Retailer package as historically named: 12ct Large Binder Clips - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "binder-clips-target-us-54190032",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-54190032",
+          "displayName": "up&up Medium Steel Binder Clips — 12-Count",
+          "offerUnitDescription": "One retail pack containing 12 medium binder clips.",
+          "priority": 2
+        },
+        {
+          "linkId": "binder-clips-amazon-us-b00tq8fdb8",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00TQ8FDB8",
+          "displayName": "ACCO Medium Binder Clips, Black, 2 Boxes of 12 (72062)",
+          "offerUnitDescription": "One pack of 2 boxes (24 medium clips); one catalog package.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "binders",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "binders-target-us-1004913482",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1004913482",
+          "displayName": "Avery Durable View 1.5 Inch Binder Black",
+          "offerUnitDescription": "Retailer package as historically named: Avery Durable View 1.5 Inch Binder Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "binders-amazon-us-b000wfpq8o",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B000WFPQ8O",
+          "displayName": "Avery Durable View 3-Ring Binder, 1.5 in Slant Rings, Black (17021)",
+          "offerUnitDescription": "One 1.5-inch black binder; one catalog binder (buy two for the default quantity).",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "book-stand",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "book-stand-target-us-92344062",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92344062",
+          "displayName": "Acrylic Tablet and Book Stand - Brightroom",
+          "offerUnitDescription": "One acrylic book and tablet stand with a fixed angle, not a multipack.",
+          "priority": 1
+        },
+        {
+          "linkId": "book-stand-amazon-us-b081611dlh",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B081611DLH",
+          "displayName": "Readaeer Portable Adjustable Book Stand for Textbooks, White",
+          "offerUnitDescription": "One adjustable book stand; one catalog book stand.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "calculator",
+      "itemVersion": 6,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "calculator-target-us-82546536",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-82546536",
+          "displayName": "Texas Instruments 30XIIS Scientific Calculator - Black",
+          "offerUnitDescription": "One TI-30XIIS scientific calculator; it is not a graphing calculator.",
+          "priority": 1
+        },
+        {
+          "linkId": "calculator-target-us-88924811",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88924811",
+          "displayName": "Texas Instruments TI-84 Plus Graphing Calculator White",
+          "offerUnitDescription": "Retailer package as historically named: Texas Instruments TI-84 Plus Graphing Calculator White. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "calculator-target-us-14773104",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14773104",
+          "displayName": "Texas Instruments TI-30XS MultiView Scientific Calculator",
+          "offerUnitDescription": "One TI-30XS MultiView scientific calculator; not a graphing calculator.",
+          "priority": 3
+        },
+        {
+          "linkId": "calculator-amazon-us-b00000jbnx",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00000JBNX",
+          "displayName": "Texas Instruments TI-30XIIS Scientific Calculator, Black",
+          "offerUnitDescription": "One TI-30XIIS scientific calculator (not graphing); one catalog calculator.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "desk-mat",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "desk-mat-target-us-92344063",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92344063",
+          "displayName": "Brightroom Non-Slip Rollup Desk Mat, Green",
+          "offerUnitDescription": "One green 14 by 24 inch polyurethane desk mat with a non-slip backing.",
+          "priority": 1
+        },
+        {
+          "linkId": "desk-mat-amazon-us-b0dczqly8w",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0DCZQLY8W",
+          "displayName": "YSAGi PU Leather Desk Pad, Olive Beige, 35.4 x 17 in",
+          "offerUnitDescription": "One 35.4 x 17 in desk pad; one catalog desk mat.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "dry-erase-markers",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "dry-erase-markers-amazon-us-b0019debs4",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0019DEBS4",
+          "displayName": "EXPO 4-Pack, Black Chisel-Tip Markers",
+          "offerUnitDescription": "One 4-count pack of black markers; four catalog markers.",
+          "priority": 1
+        },
+        {
+          "linkId": "dry-erase-markers-walmart-us-19637102164",
+          "retailer": "walmart",
+          "market": "US",
+          "url": "https://www.walmart.com/ip/19637102164",
+          "displayName": "EXPO Black XL-Tip Dry-Erase Marker, 1 Count",
+          "offerUnitDescription": "One black dry-erase marker with an XL tip.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "envelopes",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "envelopes-target-us-14476990",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14476990",
+          "displayName": "45ct Press and Seal Security Envelopes White - up&up",
+          "offerUnitDescription": "Retailer package as historically named: 45ct Press and Seal Security Envelopes White - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "erasers",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "erasers-target-us-13296292",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13296292",
+          "displayName": "Pentel Hi-Polymer Erasers 4ct",
+          "offerUnitDescription": "Retailer package as historically named: Pentel Hi-Polymer Erasers 4ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "folders",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "folders-amazon-us-b07k91gv6n",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07K91GV6N",
+          "displayName": "Amazon Basics Heavy Duty Plastic Folders with 2 Pockets, 12 Pack",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics Heavy Duty Plastic Folders with 2 Pockets, 12 Pack. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "folders-target-us-17079607",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-17079607",
+          "displayName": "2 Pocket Plastic Folder with Prongs Blue - up&up",
+          "offerUnitDescription": "Retailer package as historically named: 2 Pocket Plastic Folder with Prongs Blue - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "glue",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "glue-target-us-14046171",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14046171",
+          "displayName": "Elmer's 4oz Washable School Glue - White",
+          "offerUnitDescription": "One 4 oz bottle of washable white school glue, not a multipack.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "highlighters",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "highlighters-target-us-86795210",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-86795210",
+          "displayName": "Sharpie 12pk Highlighters Smear Guard Chisel Tip Assorted Colors",
+          "offerUnitDescription": "Retailer package as historically named: Sharpie 12pk Highlighters Smear Guard Chisel Tip Assorted Colors. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "highlighters-target-us-47988083",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-47988083",
+          "displayName": "Sharpie Pocket Highlighters — Yellow 4-Pack",
+          "offerUnitDescription": "One pack of four yellow pocket highlighters; not four packs.",
+          "priority": 2
+        },
+        {
+          "linkId": "highlighters-target-us-52901906",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52901906",
+          "displayName": "Zebra Mildliner Dual-Tip Highlighters — 15-Pack",
+          "offerUnitDescription": "One pack of 15 dual-tip highlighters; counts as 15 individual catalog highlighters.",
+          "priority": 3
+        },
+        {
+          "linkId": "highlighters-amazon-us-b002oncfpo",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B002ONCFPO",
+          "displayName": "Sharpie Pocket Highlighters, Narrow Chisel Tip, Fluorescent Yellow, 4 Count",
+          "offerUnitDescription": "One 4-pack of yellow highlighters; four catalog highlighters.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "index-cards",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "index-cards-target-us-14510696",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14510696",
+          "displayName": "100ct 3 x 5 Ruled Index Cards White - up&up",
+          "offerUnitDescription": "Retailer package as historically named: 100ct 3 x 5 Ruled Index Cards White - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "index-cards-amazon-us-b06xsrlp51",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B06XSRLP51",
+          "displayName": "Amazon Basics Heavy Weight Ruled Index Cards",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics Heavy Weight Ruled Index Cards. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "index-cards-target-us-13429663",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13429663",
+          "displayName": "up&up Unruled White Index Cards — 3 x 5 inches, 100 Count",
+          "offerUnitDescription": "One retail pack of 100 unruled 3 x 5-inch index cards.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "lap-desk",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "lap-desk-target-us-1000177844",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1000177844",
+          "displayName": "LAPGEAR Home Office Lap Desk, Oak Woodgrain",
+          "offerUnitDescription": "Retailer package as historically named: LAPGEAR Home Office Lap Desk, Oak Woodgrain. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "lap-desk-amazon-us-b089p33w98",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B089P33W98",
+          "displayName": "LAPGEAR Home Office Lap Desk with Device Ledge Mouse Pad and Phone Holder - Oak Woodgrain",
+          "offerUnitDescription": "Retailer package as historically named: LAPGEAR Home Office Lap Desk with Device Ledge Mouse Pad and Phone Holder - Oak Woodgrain. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "laptop-bag",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "laptop-bag-target-us-86065972",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-86065972",
+          "displayName": "14\" Laptop Sleeve - heyday Black/Gold",
+          "offerUnitDescription": "One padded zip sleeve with a carry handle for laptops up to 14 inches.",
+          "priority": 1
+        },
+        {
+          "linkId": "laptop-bag-amazon-us-b0bhnpzz4q",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0BHNPZZ4Q",
+          "displayName": "tomtoc 360 Protective Laptop Sleeve for 14-inch Laptops",
+          "offerUnitDescription": "One 14-inch padded laptop sleeve; one catalog sleeve.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "loose-leaf-paper",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "loose-leaf-paper-target-us-91530223",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91530223",
+          "displayName": "175ct Wide Ruled Loose Leaf Notebook Filler Paper - dealworthy",
+          "offerUnitDescription": "Retailer package as historically named: 175ct Wide Ruled Loose Leaf Notebook Filler Paper - dealworthy. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "loose-leaf-paper-amazon-us-b08vffb23b",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08VFFB23B",
+          "displayName": "Oxford Filler Paper, Wide Ruled, 500 Sheets",
+          "offerUnitDescription": "Retailer package as historically named: Oxford Filler Paper, Wide Ruled, 500 Sheets. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "loose-leaf-paper-target-us-91530234",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91530234",
+          "displayName": "dealworthy College-Ruled Filler Paper — 175 Sheets",
+          "offerUnitDescription": "One pack containing 175 college-ruled sheets, 8 x 10.5 inches; not full letter size.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "notebooks",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "notebooks-amazon-us-b00d3or58a",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00D3OR58A",
+          "displayName": "Oxford Spiral Notebook 6 Pack, 1 Subject, College Ruled",
+          "offerUnitDescription": "Retailer package as historically named: Oxford Spiral Notebook 6 Pack, 1 Subject, College Ruled. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "notebooks-target-us-14430361",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14430361",
+          "displayName": "Five Star 200pg 5 Subjects Wide Ruled Spiral Notebook Colors May Vary",
+          "offerUnitDescription": "Retailer package as historically named: Five Star 200pg 5 Subjects Wide Ruled Spiral Notebook Colors May Vary. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "notebooks-target-us-92502134",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92502134",
+          "displayName": "Five Star One-Subject College-Ruled Spiral Notebook — Black, model 72057",
+          "offerUnitDescription": "One notebook; maker and retailer descriptions specify 100 double-sided sheets, 8.5 x 11 inches when removed. Count one catalog notebook, not 100 notebooks.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "paper-clips",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "paper-clips-target-us-14471407",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14471407",
+          "displayName": "140ct Paper Clips Small - up&up",
+          "offerUnitDescription": "Retailer package as historically named: 140ct Paper Clips Small - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "paper-clips-amazon-us-b074k7nqvq",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B074K7NQVQ",
+          "displayName": "Amazon Basics Jumbo Size Office Paper Clips, 1000 Count",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics Jumbo Size Office Paper Clips, 1000 Count. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "paper-clips-target-us-14071328",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14071328",
+          "displayName": "up&up Jumbo Steel Paper Clips — Silver, 100-Count",
+          "offerUnitDescription": "One retail box containing 100 jumbo paper clips, each approximately 1.75 inches long.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "pencil-case",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "pencil-case-amazon-us-b09qm2drbv",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B09QM2DRBV",
+          "displayName": "EASTHILL Big Capacity Pencil Case, Green",
+          "offerUnitDescription": "Retailer package as historically named: EASTHILL Big Capacity Pencil Case, Green. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "pencil-case-target-us-89628614",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89628614",
+          "displayName": "Hard Sided Zipper Pencil Case Clear - up&up",
+          "offerUnitDescription": "Retailer package as historically named: Hard Sided Zipper Pencil Case Clear - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "pencil-sharpener",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "pencil-sharpener-amazon-us-b00006iee2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00006IEE2",
+          "displayName": "STAEDTLER Metal Double Hole Sharpener with Oval Tub, Assorted Colors",
+          "offerUnitDescription": "One manual two-hole sharpener with a lidded shavings tub; one catalog sharpener. The colour is assorted.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "pencils",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "pencils-target-us-14790193",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14790193",
+          "displayName": "Ticonderoga 30ct Pencil Yellow",
+          "offerUnitDescription": "Retailer package as historically named: Ticonderoga 30ct Pencil Yellow. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "pencils-amazon-us-b0026icm1e",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0026ICM1E",
+          "displayName": "uni-ball KuruToga Mechanical Pencil, 0.5mm",
+          "offerUnitDescription": "One 0.5 mm mechanical pencil.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "pens",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "pens-amazon-us-b002fszp5a",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B002FSZP5A",
+          "displayName": "uni-ball Jetstream RT Retractable Ballpoint Pens, 0.7mm, Black, 3-Pack",
+          "offerUnitDescription": "Three black retractable ballpoint pens (0.7 mm) in one pack.",
+          "priority": 1
+        },
+        {
+          "linkId": "pens-target-us-14398025",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14398025",
+          "displayName": "Paper Mate Ink Joy 8pk 300RT Ballpoint Pens 1.0mm Black",
+          "offerUnitDescription": "Retailer package as historically named: Paper Mate Ink Joy 8pk 300RT Ballpoint Pens 1.0mm Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "permanent-marker",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "permanent-marker-target-us-14790227",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14790227",
+          "displayName": "Sharpie Magnum Black Chisel-Tip Permanent Marker",
+          "offerUnitDescription": "One black permanent marker with an extra-wide chisel tip.",
+          "priority": 1
+        },
+        {
+          "linkId": "permanent-marker-amazon-us-b0017tmghi",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0017TMGHI",
+          "displayName": "Sharpie Magnum Permanent Marker, Oversized Chisel Tip, Black, 1 Count",
+          "offerUnitDescription": "One black Magnum marker; one catalog marker.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "planner",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "planner-target-us-94884954",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94884954",
+          "displayName": "Day Designer 7in x 9in 2026-2027 Planning Calendar Fleurie Blue",
+          "offerUnitDescription": "Retailer package as historically named: Day Designer 7in x 9in 2026-2027 Planning Calendar Fleurie Blue. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "planner-amazon-us-b079gxfr7s",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B079GXFR7S",
+          "displayName": "Clever Fox Undated Weekly Planner, Monthly and Weekly Layout, Black",
+          "offerUnitDescription": "One undated weekly planner; one catalog planner.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "postage-stamps",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "rubber-bands",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "rubber-bands-target-us-83901196",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-83901196",
+          "displayName": "300ct Rubber Bands Assorted Size and Colors - up&up",
+          "offerUnitDescription": "Retailer package as historically named: 300ct Rubber Bands Assorted Size and Colors - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "rubber-bands-amazon-us-b076hxp5sb",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B076HXP5SB",
+          "displayName": "Amazon Basics Rubber Bands",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics Rubber Bands. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "ruler",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "ruler-target-us-14471599",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14471599",
+          "displayName": "12in Metal Ruler - up&up",
+          "offerUnitDescription": "Retailer package as historically named: 12in Metal Ruler - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "ruler-amazon-us-b00094a48a",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00094A48A",
+          "displayName": "Westcott 10415 12-Inch Stainless Steel Ruler with Cork Base",
+          "offerUnitDescription": "One 12-inch stainless steel ruler; one catalog ruler.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "scissors",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "scissors-amazon-us-b01brgu8r0",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01BRGU8R0",
+          "displayName": "Amazon Basics Multipurpose Stainless Steel Office Scissors, 3 Pack",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics Multipurpose Stainless Steel Office Scissors, 3 Pack. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "scissors-target-us-14788023",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14788023",
+          "displayName": "8in Home and Office Scissors - up&up",
+          "offerUnitDescription": "Retailer package as historically named: 8in Home and Office Scissors - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "scissors-target-us-51576339",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-51576339",
+          "displayName": "Scotch Precision Scissors — 8 in",
+          "offerUnitDescription": "One pair of 8-inch scissors; catalog quantity 1 tool, not a multipack.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "staple-remover",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "staple-remover-amazon-us-b0006hvu4m",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0006HVU4M",
+          "displayName": "Bostitch Office Professional Magnetic Easy Staple Remover, Black",
+          "offerUnitDescription": "One push-style staple remover with a magnetic tip, not a multipack.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "stapler",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "stapler-amazon-us-b079zv4v3c",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B079ZV4V3C",
+          "displayName": "Amazon Basics Office Stapler with 1000 Staples, 25 Sheet Capacity",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics Office Stapler with 1000 Staples, 25 Sheet Capacity. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "stapler-target-us-92452087",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92452087",
+          "displayName": "Swingline All-In-One Stapler Rio Red",
+          "offerUnitDescription": "Retailer package as historically named: Swingline All-In-One Stapler Rio Red. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "staples",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "staples-target-us-83901186",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-83901186",
+          "displayName": "5000 Standard Staples - up&up",
+          "offerUnitDescription": "Retailer package as historically named: 5000 Standard Staples - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "staples-amazon-us-b00006ifmp",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00006IFMP",
+          "displayName": "Bostitch Standard Staples, 1/4 in Leg, 5,000 Count (SBS1914CP)",
+          "offerUnitDescription": "One box of 5,000 standard staples; one catalog package.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "sticky-notes",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "sticky-notes-target-us-14471143",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14471143",
+          "displayName": "Sticky Notes Cube 3in x 3in Multicolor - up&up",
+          "offerUnitDescription": "Retailer package as historically named: Sticky Notes Cube 3in x 3in Multicolor - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "sticky-notes-target-us-54664509",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-54664509",
+          "displayName": "Post-it Super Sticky Notes — Energy Boost, 3 x 3 in, 6 Pads",
+          "offerUnitDescription": "One pack of 6 pads, each containing 70 sheets (420 sheets total); counts as 6 catalog pads.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "tablet-stylus",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "tablet-stylus-target-us-89564384",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89564384",
+          "displayName": "Apple Pencil (USB-C)",
+          "offerUnitDescription": "Retailer package as historically named: Apple Pencil (USB-C). Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "tablet-stylus-amazon-us-b07k1wwbjk",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07K1WWBJK",
+          "displayName": "Apple Pencil (2nd Generation)",
+          "offerUnitDescription": "One second-generation Apple Pencil for compatible iPads. Not compatible with iPad (A16); check your exact iPad model before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "tape",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "tape-target-us-14045903",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14045903",
+          "displayName": "Scotch Magic Tape with Dispenser",
+          "offerUnitDescription": "One 0.75 in x 700 in roll of Scotch Magic tape in one dispenser, not a multipack.",
+          "priority": 1
+        },
+        {
+          "linkId": "tape-target-us-16677586",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-16677586",
+          "displayName": "Scotch Heavy Duty Shipping Packing Tape Roll with Dispenser",
+          "offerUnitDescription": "One 1.88 in x 27.7 yd roll of packing tape with one dispenser, not a multipack.",
+          "priority": 2
+        },
+        {
+          "linkId": "tape-target-us-17079290",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-17079290",
+          "displayName": "Scotch Magic Tape with Dispensers — 2-Pack",
+          "offerUnitDescription": "One pack containing 2 rolls of matte office tape, each in a dispenser; counts as 2 catalog rolls.",
+          "priority": 3
+        },
+        {
+          "linkId": "tape-amazon-us-b00004ytjf",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00004YTJF",
+          "displayName": "Scotch Magic Tape with Dispenser, 3/4 x 650 in, 1 Roll (122)",
+          "offerUnitDescription": "One roll of Magic Tape in a dispenser; one catalog roll (buy two for the default quantity).",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "textbooks",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "three-hole-punch",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "three-hole-punch-amazon-us-b0879ynttp",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0879YNTTP",
+          "displayName": "Amazon Basics 3 Hole Punch, 10 Sheet Capacity, Black",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics 3 Hole Punch, 10 Sheet Capacity, Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "three-hole-punch-target-us-89241313",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89241313",
+          "displayName": "Swingline Precision Pro Punch: Metal 3-Hole Puncher for Binder, Black",
+          "offerUnitDescription": "Retailer package as historically named: Swingline Precision Pro Punch: Metal 3-Hole Puncher for Binder, Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "waterproof-backpack",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "waterproof-backpack-target-us-1002719850",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1002719850",
+          "displayName": "Naturehike 20–30 L Rain Cover, Orange",
+          "offerUnitDescription": "One orange cover for 20–30 L backpacks. Capacity includes 26 L. Confirm pack shape and dimensions.",
+          "priority": 1
+        },
+        {
+          "linkId": "waterproof-backpack-target-us-1003258846",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1003258846",
+          "displayName": "Unique Bargains Waterproof Backpack Rain Cover with Vertical Reflective Strap Black S 30-40L",
+          "offerUnitDescription": "Retailer package as historically named: Unique Bargains Waterproof Backpack Rain Cover with Vertical Reflective Strap Black S 30-40L. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "waterproof-backpack-amazon-us-b0dkc3zp43",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0DKC3ZP43",
+          "displayName": "Waterproof Backpack Rain Cover with Vertical Reflective Strap, Black, S (30-40L)",
+          "offerUnitDescription": "One backpack rain cover for 30-40 L packs; one catalog cover.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "whiteout",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "whiteout-target-us-11281036",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-11281036",
+          "displayName": "BIC Wite-Out EZ Correct Correction Tape, 2 pack",
+          "offerUnitDescription": "One retail pack containing two BIC Wite-Out EZ Correct correction-tape dispensers.",
+          "priority": 1
+        },
+        {
+          "linkId": "whiteout-amazon-us-b002mgjzre",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B002MGJZRE",
+          "displayName": "BIC Wite-Out EZ Correct Correction Tape, 10 Count",
+          "offerUnitDescription": "Retailer package as historically named: BIC Wite-Out EZ Correct Correction Tape, 10 Count. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    }
+  ]
+}

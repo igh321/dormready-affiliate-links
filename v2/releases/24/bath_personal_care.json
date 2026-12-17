@@ -1,0 +1,1630 @@
+{
+  "schemaVersion": 2,
+  "categoryId": "bath_personal_care",
+  "affiliateRevision": 24,
+  "catalogRevision": 18,
+  "items": [
+    {
+      "itemId": "bath-mat",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "bath-mat-target-us-81781729",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81781729",
+          "displayName": "Room Essentials Everyday Chenille Bath Rug, Dark Gray",
+          "offerUnitDescription": "One 17 by 24 inch dark gray chenille bathroom floor mat.",
+          "priority": 1
+        },
+        {
+          "linkId": "bath-mat-amazon-us-b07fpqzg6v",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07FPQZG6V",
+          "displayName": "GORILLA GRIP Absorbent Chenille Bath Rug, 24 x 17 in, Gray",
+          "offerUnitDescription": "One 24 x 17 in chenille bath mat; one catalog mat.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "bath-towels",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "bath-towels-target-us-81781675",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81781675",
+          "displayName": "Everyday Bath Towel White - Room Essentials",
+          "offerUnitDescription": "One bath towel; the catalog quantity counts individual bath towels.",
+          "priority": 1
+        },
+        {
+          "linkId": "bath-towels-amazon-us-b00q7jfdkk",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00Q7JFDKK",
+          "displayName": "Amazon Basics 6 Piece Oversized Fade Resistant Cotton Towel Set",
+          "offerUnitDescription": "One six-piece towel set: two bath towels, two hand towels and two washcloths. This mixed pack is not six catalog bath towels.",
+          "priority": 2
+        },
+        {
+          "linkId": "bath-towels-target-us-78461675",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-78461675",
+          "displayName": "Casaluna Organic Bath Towel, White",
+          "offerUnitDescription": "One bath towel; select Bath Towel, not the larger Bath Sheet.",
+          "priority": 3
+        },
+        {
+          "linkId": "bath-towels-target-us-81781666",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81781666",
+          "displayName": "Room Essentials Everyday Bath Towel, Black",
+          "offerUnitDescription": "One bath towel; not a mixed towel set.",
+          "priority": 4
+        },
+        {
+          "linkId": "bath-towels-target-us-87276540",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87276540",
+          "displayName": "Threshold Performance Plus Bath Towel, Light Gray",
+          "offerUnitDescription": "One bath towel; not a mixed towel set.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "body-lotion",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "body-lotion-target-us-13977969",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13977969",
+          "displayName": "CeraVe Daily Moisturizing Face and Body Lotion - 12 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: CeraVe Daily Moisturizing Face and Body Lotion - 12 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "body-lotion-target-us-11005180",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-11005180",
+          "displayName": "Eucerin Daily Hydration Unscented Body Lotion, 16.9 fl oz",
+          "offerUnitDescription": "One 16.9 fl oz bottle of body lotion.",
+          "priority": 2
+        },
+        {
+          "linkId": "body-lotion-target-us-52722567",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52722567",
+          "displayName": "La Roche-Posay Lipikar Daily Repair Body Lotion, 13.52 fl oz",
+          "offerUnitDescription": "One 13.52 fl oz bottle of body lotion.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "body-wash",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "body-wash-target-us-16249119",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-16249119",
+          "displayName": "Dove Beauty Deep Moisture Body Wash - 30.6 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: Dove Beauty Deep Moisture Body Wash - 30.6 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "body-wash-amazon-us-b00sk71sag",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00SK71SAG",
+          "displayName": "Dove Body Wash with Pump Sensitive Skin, 30.6 oz",
+          "offerUnitDescription": "Retailer package as historically named: Dove Body Wash with Pump Sensitive Skin, 30.6 oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "body-wash-target-us-11695275",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-11695275",
+          "displayName": "Dove Sensitive Skin Body Wash, 20 fl oz",
+          "offerUnitDescription": "One 20 fl oz bottle of body wash.",
+          "priority": 3
+        },
+        {
+          "linkId": "body-wash-target-us-80166009",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-80166009",
+          "displayName": "Native Coconut & Vanilla Body Wash, 18 fl oz",
+          "offerUnitDescription": "One 18 fl oz bottle of body wash.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "conditioner",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "conditioner-target-us-51850596",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-51850596",
+          "displayName": "Garnier Fructis Sleek & Shine Smoothing Conditioner - 12 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: Garnier Fructis Sleek & Shine Smoothing Conditioner - 12 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "conditioner-target-us-16448163",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-16448163",
+          "displayName": "Dove Daily Moisture Conditioner, 12 fl oz",
+          "offerUnitDescription": "One 12 fl oz bottle of rinse-out conditioner.",
+          "priority": 2
+        },
+        {
+          "linkId": "conditioner-target-us-51397274",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-51397274",
+          "displayName": "Kristin Ess The One Signature Conditioner, 10 fl oz",
+          "offerUnitDescription": "One 10 fl oz bottle of rinse-out conditioner.",
+          "priority": 3
+        },
+        {
+          "linkId": "conditioner-target-us-93537351",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93537351",
+          "displayName": "Native Coconut & Vanilla Moisturizing Conditioner, 16.5 fl oz",
+          "offerUnitDescription": "One 16.5 fl oz container of rinse-out conditioner.",
+          "priority": 4
+        },
+        {
+          "linkId": "conditioner-amazon-us-b01m0x6pdl",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01M0X6PDL",
+          "displayName": "Garnier Fructis Sleek & Shine Conditioner, 21 fl oz",
+          "offerUnitDescription": "One 21 fl oz bottle; one catalog container.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "contact-lens-supplies",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "cotton-pads",
+      "itemVersion": 2,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "cotton-pads-amazon-us-b09542g9zn",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B09542G9ZN",
+          "displayName": "Amazon Essentials Cotton Rounds, 100 Count",
+          "offerUnitDescription": "One pack of 100 cotton rounds.",
+          "priority": 1
+        },
+        {
+          "linkId": "cotton-pads-target-us-81906602",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81906602",
+          "displayName": "Premium Cotton Rounds - 100ct - up&up",
+          "offerUnitDescription": "Retailer package as historically named: Premium Cotton Rounds - 100ct - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "cotton-pads-target-us-13699415",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13699415",
+          "displayName": "up&up Basic Cotton Rounds, 100 count",
+          "offerUnitDescription": "One package of 100 disposable cotton rounds.",
+          "priority": 3
+        },
+        {
+          "linkId": "cotton-balls-target-us-92795044",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92795044",
+          "displayName": "Jumbo Cotton Balls - 200ct - up&up",
+          "offerUnitDescription": "One 200-count bag of cotton balls.",
+          "priority": 4
+        },
+        {
+          "linkId": "cotton-balls-target-us-17426261",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-17426261",
+          "displayName": "up&up Organic Cotton Balls, 200 count",
+          "offerUnitDescription": "One retail bag containing 200 cotton balls.",
+          "priority": 5
+        },
+        {
+          "linkId": "cotton-balls-target-us-92390273",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92390273",
+          "displayName": "Q-tips Super Jumbo Cotton Balls, 100 count",
+          "offerUnitDescription": "One retail bag containing 100 cotton balls.",
+          "priority": 6
+        }
+      ]
+    },
+    {
+      "itemId": "dental-floss",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "dental-floss-target-us-79704815",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-79704815",
+          "displayName": "Oral-B Glide Pro-Health Comfort Plus Dental Floss - 3pk",
+          "offerUnitDescription": "Retailer package as historically named: Oral-B Glide Pro-Health Comfort Plus Dental Floss - 3pk. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "dental-floss-target-us-13508348",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13508348",
+          "displayName": "Oral-B Glide Pro-Health Deep Clean Floss, Cool Mint, 2 pack",
+          "offerUnitDescription": "One pack containing two floss dispensers, 40 meters each; counts as two catalog floss containers.",
+          "priority": 2
+        },
+        {
+          "linkId": "dental-floss-target-us-94643932",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94643932",
+          "displayName": "Cocolab Cocofloss Refillable Expanding Dental Floss - Delightful Mint, 33 yd",
+          "offerUnitDescription": "One refillable dispenser containing one 33-yard (30-meter) roll of floss.",
+          "priority": 3
+        },
+        {
+          "linkId": "dental-floss-amazon-us-b00ub7biw6",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00UB7BIW6",
+          "displayName": "Oral-B Glide Deep Clean Floss, Cool Mint, 40 m",
+          "offerUnitDescription": "One 40 m floss dispenser; one catalog container (default quantity two).",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "deodorant",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "deodorant-target-us-75567578",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-75567578",
+          "displayName": "Native Solid Deodorant for Women & Men - Coconut & Vanilla - Aluminum-Free 2.65oz",
+          "offerUnitDescription": "Retailer package as historically named: Native Solid Deodorant for Women & Men - Coconut & Vanilla - Aluminum-Free 2.65oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "deodorant-target-us-94966819",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94966819",
+          "displayName": "Native Sea Salt & Cedar Deodorant, 3.1 oz",
+          "offerUnitDescription": "One 3.1 oz deodorant stick; not a multipack.",
+          "priority": 2
+        },
+        {
+          "linkId": "deodorant-amazon-us-b07gb3nvn1",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07GB3NVN1",
+          "displayName": "Native Aluminum-Free Deodorant, Coconut & Vanilla, 2.65 oz",
+          "offerUnitDescription": "One 2.65 oz deodorant stick; one catalog stick.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "eye-cream",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "eye-cream-target-us-15091205",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-15091205",
+          "displayName": "CeraVe Under Eye Cream Repair for Dark Circles and Puffiness - .5oz: Hyaluronic Acid, Ceramides, Aluminum-Free, Dye-Free",
+          "offerUnitDescription": "Retailer package as historically named: CeraVe Under Eye Cream Repair for Dark Circles and Puffiness - .5oz: Hyaluronic Acid, Ceramides, Aluminum-Free, Dye-Free. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "eye-cream-amazon-us-b00jjpmxdo",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00JJPMXDO",
+          "displayName": "CeraVe Eye Repair Cream, Under Eye Cream for Puffiness and Bags, 0.5oz",
+          "offerUnitDescription": "Retailer package as historically named: CeraVe Eye Repair Cream, Under Eye Cream for Puffiness and Bags, 0.5oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "eye-cream-target-us-16600135",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-16600135",
+          "displayName": "Neutrogena Hydro Boost Fragrance-Free Eye Gel Cream, 0.5 fl oz",
+          "offerUnitDescription": "One 0.5 fl oz tube of eye-area moisturizer.",
+          "priority": 3
+        },
+        {
+          "linkId": "eye-cream-target-us-94582459",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94582459",
+          "displayName": "RoC Derm Correxion Dark Circle Eye Repair, 15 mL",
+          "offerUnitDescription": "One 15 mL tube of eye cream.",
+          "priority": 4
+        },
+        {
+          "linkId": "eye-cream-target-us-94595012",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94595012",
+          "displayName": "Bubble Star Dew Hydrating Eye Cream, 0.5 fl oz",
+          "offerUnitDescription": "One 0.5 fl oz container of eye cream.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "face-wash",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "face-wash-amazon-us-b01n1ll62w",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01N1LL62W",
+          "displayName": "CeraVe - Foaming Facial Cleanser 16oz",
+          "offerUnitDescription": "Retailer package as historically named: CeraVe - Foaming Facial Cleanser 16oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "face-wash-target-us-51148110",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-51148110",
+          "displayName": "CeraVe Foaming Face Wash with Hyaluronic Acid and Niacinamide for Oily Skin - 16 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: CeraVe Foaming Face Wash with Hyaluronic Acid and Niacinamide for Oily Skin - 16 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "face-wash-target-us-51195474",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-51195474",
+          "displayName": "La Roche-Posay Toleriane Hydrating Facial Cleanser, 13.52 fl oz",
+          "offerUnitDescription": "One 13.52 fl oz pump bottle of facial cleanser.",
+          "priority": 3
+        },
+        {
+          "linkId": "face-wash-target-us-51195574",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-51195574",
+          "displayName": "La Roche-Posay Toleriane Purifying Facial Cleanser, 13.52 fl oz",
+          "offerUnitDescription": "One 13.52 fl oz pump bottle of facial cleanser.",
+          "priority": 4
+        },
+        {
+          "linkId": "face-wash-target-us-76198439",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-76198439",
+          "displayName": "CeraVe Hydrating Facial Cleanser, 8 fl oz",
+          "offerUnitDescription": "One 8 fl oz bottle of facial cleanser.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "feminine-products",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "feminine-products-target-us-84743586",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-84743586",
+          "displayName": "L. Organic Cotton Full Size Multipack Tampons - Light/Regular - 30ct",
+          "offerUnitDescription": "Retailer package as historically named: L. Organic Cotton Full Size Multipack Tampons - Light/Regular - 30ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "feminine-products-target-us-14381214",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14381214",
+          "displayName": "Always Infinity FlexFoam Unscented Pads without Wings, Size 2, 32 count",
+          "offerUnitDescription": "One package of 32 super-absorbency pads without wings.",
+          "priority": 2
+        },
+        {
+          "linkId": "feminine-products-target-us-94287167",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94287167",
+          "displayName": "Tampax Pearl Unscented Duo Tampons, Regular/Super, 68 count",
+          "offerUnitDescription": "One 68-tampon box with regular and super absorbencies.",
+          "priority": 3
+        },
+        {
+          "linkId": "feminine-products-amazon-us-b01my0g733",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01MY0G733",
+          "displayName": "Tampax Pearl Tampons Multipack, Regular/Super, Unscented, 34 Count",
+          "offerUnitDescription": "One box of 34 tampons in regular and super absorbencies; one catalog pack.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "glasses-backup",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "hair-brush-comb",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hair-brush-comb-target-us-89281162",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89281162",
+          "displayName": "Wet Brush Original Detangler Hair Brush - Midnight",
+          "offerUnitDescription": "Retailer package as historically named: Wet Brush Original Detangler Hair Brush - Midnight. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "hair-brush-comb-amazon-us-b005lpn8r6",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B005LPN8R6",
+          "displayName": "Wet Brush Original Detangler Hair Brush",
+          "offerUnitDescription": "Retailer package as historically named: Wet Brush Original Detangler Hair Brush. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "hair-brush-comb-target-us-87842798",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87842798",
+          "displayName": "Wet Brush Original Detangler",
+          "offerUnitDescription": "One detangling hairbrush; confirm the color offered on the product page.",
+          "priority": 3
+        },
+        {
+          "linkId": "hair-brush-comb-target-us-90993233",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90993233",
+          "displayName": "UNbrush Detangler Hair Brush",
+          "offerUnitDescription": "One vented detangling hairbrush; choose the available color.",
+          "priority": 4
+        },
+        {
+          "linkId": "hair-brush-comb-target-us-94239442",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94239442",
+          "displayName": "Tangle Teezer Ultimate Detangler, Black",
+          "offerUnitDescription": "One full-size detangling hairbrush.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "hair-dryer",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hair-dryer-target-us-86410108",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-86410108",
+          "displayName": "INFINITI PRO CONAIR Ionic Ceramic Hair Dryer: Volumizing, 1875 Watt, Includes Concentrator, Diffuser",
+          "offerUnitDescription": "Retailer package as historically named: INFINITI PRO CONAIR Ionic Ceramic Hair Dryer: Volumizing, 1875 Watt, Includes Concentrator, Diffuser. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "hair-dryer-target-us-80165490",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-80165490",
+          "displayName": "INFINITI PRO CONAIR SmoothWrap Hair Dryer",
+          "offerUnitDescription": "One 1875-watt hair dryer with a concentrator nozzle and diffuser.",
+          "priority": 2
+        },
+        {
+          "linkId": "hair-dryer-amazon-us-b07tt9xh98",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07TT9XH98",
+          "displayName": "INFINITIPRO BY CONAIR Hair Dryer with Diffuser & Concentrator, 1875W, Black",
+          "offerUnitDescription": "One 1875 W hair dryer with diffuser and concentrator; one catalog dryer.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "hair-products",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hair-products-target-us-17380110",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-17380110",
+          "displayName": "Not Your Mother's Clean Freak Original Dry Shampoo for All Hair Types - 7oz",
+          "offerUnitDescription": "Retailer package as historically named: Not Your Mother's Clean Freak Original Dry Shampoo for All Hair Types - 7oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "hair-products-target-us-76550582",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-76550582",
+          "displayName": "Not Your Mother’s Curl Talk Defining Cream, 6 fl oz",
+          "offerUnitDescription": "One 6 fl oz curl-styling cream container.",
+          "priority": 2
+        },
+        {
+          "linkId": "hair-products-amazon-us-b0btvth9cw",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0BTVTH9CW",
+          "displayName": "Batiste Dry Shampoo, Original, 5.71 oz",
+          "offerUnitDescription": "One 5.71 oz aerosol can; one catalog container.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "hair-styling-tools",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hair-styling-tools-target-us-52531759",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52531759",
+          "displayName": "Remington 1\" Flat Iron with Anti-Static Technology - Gray - S5502",
+          "offerUnitDescription": "Retailer package as historically named: Remington 1\" Flat Iron with Anti-Static Technology - Gray - S5502. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "hair-styling-tools-target-us-91676769",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91676769",
+          "displayName": "BaBylissPRO Nano Titanium Dual Ionic Flat Iron, Blue, 1.25-inch",
+          "offerUnitDescription": "One 1.25-inch flat iron.",
+          "priority": 2
+        },
+        {
+          "linkId": "hair-styling-tools-target-us-94433094",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94433094",
+          "displayName": "Remington Gloss Flat Iron, 2-inch",
+          "offerUnitDescription": "One flat iron with 2-inch plates; not a straightener-and-curler set.",
+          "priority": 3
+        },
+        {
+          "linkId": "hair-styling-tools-target-us-94747460",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94747460",
+          "displayName": "INFINITI PRO CONAIR XL Gloss-Glazed Flat Iron, 1-inch",
+          "offerUnitDescription": "One flat iron with 1-inch extra-long plates.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "hair-ties-clips",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hair-ties-clips-target-us-94727150",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94727150",
+          "displayName": "Goody Ouchless Black Hair Elastics, 30 Count",
+          "offerUnitDescription": "One retail pack of 30 black 4 mm hair elastics.",
+          "priority": 1
+        },
+        {
+          "linkId": "hair-ties-clips-amazon-us-b00igj1xoo",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00IGJ1XOO",
+          "displayName": "Goody Ouchless Elastic Hair Ties, Black, 4 mm, 30 Count",
+          "offerUnitDescription": "One pack of 30 black 4 mm elastics; one catalog pack.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "hand-soap",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hand-soap-target-us-75566317",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-75566317",
+          "displayName": "Mrs. Meyer's Clean Day Liquid Hand Soap - Rain Water - 12.5 fl oz: Paraben-Free, Pump Bottle",
+          "offerUnitDescription": "Retailer package as historically named: Mrs. Meyer's Clean Day Liquid Hand Soap - Rain Water - 12.5 fl oz: Paraben-Free, Pump Bottle. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "hand-soap-amazon-us-b01n6cr8x2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01N6CR8X2",
+          "displayName": "Softsoap Antibacterial Liquid Hand Soap Pump, Crisp Clean - 11.25 fluid ounce",
+          "offerUnitDescription": "Retailer package as historically named: Softsoap Antibacterial Liquid Hand Soap Pump, Crisp Clean - 11.25 fluid ounce. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "hand-soap-target-us-16764715",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-16764715",
+          "displayName": "Seventh Generation Free & Clean Liquid Hand Soap, 12 fl oz",
+          "offerUnitDescription": "One 12 fl oz pump bottle of liquid hand soap.",
+          "priority": 3
+        },
+        {
+          "linkId": "hand-soap-target-us-16989086",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-16989086",
+          "displayName": "Mrs. Meyer's Clean Day Peony Liquid Hand Soap, 12.5 fl oz",
+          "offerUnitDescription": "One 12.5 fl oz pump bottle of liquid hand soap.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "hand-towels",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hand-towels-target-us-87276549",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87276549",
+          "displayName": "Performance Plus Hand Towel White - Threshold",
+          "offerUnitDescription": "Retailer package as historically named: Performance Plus Hand Towel White - Threshold. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "hand-towels-amazon-us-b07c41syj7",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07C41SYJ7",
+          "displayName": "Amazon Basics Soft and Thick Cotton Hand Towels, 16 x 26 in, White, 12-Pack",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics Soft and Thick Cotton Hand Towels, 16 x 26 in, White, 12-Pack. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "hand-towels-target-us-81781718",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81781718",
+          "displayName": "Room Essentials Everyday Hand Towel, Black",
+          "offerUnitDescription": "One hand towel, not a mixed towel set.",
+          "priority": 3
+        },
+        {
+          "linkId": "hand-towels-target-us-91920997",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91920997",
+          "displayName": "Casaluna Organic Hand Towels, Natural, 2 pack",
+          "offerUnitDescription": "One two-hand-towel pack; counts as two catalog hand towels.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "lip-balm",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "lip-balm-amazon-us-b06xdcpyyl",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B06XDCPYYL",
+          "displayName": "Aquaphor Lip Repair Ointment, 0.35 oz, Pack of 2",
+          "offerUnitDescription": "Retailer package as historically named: Aquaphor Lip Repair Ointment, 0.35 oz, Pack of 2. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "lip-balm-target-us-13587010",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13587010",
+          "displayName": "Burt's Bees Origin Beeswax Lip Balm - 0.6oz/4ct",
+          "offerUnitDescription": "Retailer package as historically named: Burt's Bees Origin Beeswax Lip Balm - 0.6oz/4ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "lip-balm-target-us-13288300",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13288300",
+          "displayName": "Aquaphor Immediate Relief Lip Repair Balm, 0.35 fl oz",
+          "offerUnitDescription": "One 0.35 fl oz lip-balm tube; not a multipack.",
+          "priority": 3
+        },
+        {
+          "linkId": "lip-balm-target-us-86656816",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-86656816",
+          "displayName": "Burt's Bees Strawberry Lemonade Lip Balm, 0.15 oz",
+          "offerUnitDescription": "One 0.15 oz lip-balm stick; not a multipack.",
+          "priority": 4
+        },
+        {
+          "linkId": "lip-balm-target-us-92164083",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92164083",
+          "displayName": "Sun Bum Lip Balm Tube SPF 30, 0.5 fl oz",
+          "offerUnitDescription": "One 0.5 fl oz tube of SPF lip balm.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "makeup",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "makeup-target-us-89229596",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89229596",
+          "displayName": "e.l.f. Lash XTNDR Tubing Mascara - Pitch Black - 0.25oz",
+          "offerUnitDescription": "Retailer package as historically named: e.l.f. Lash XTNDR Tubing Mascara - Pitch Black - 0.25oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "makeup-amazon-us-b0cpfy2szm",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0CPFY2SZM",
+          "displayName": "e.l.f. Lash XTNDR Tubing Mascara, Pitch Black, 0.25 oz",
+          "offerUnitDescription": "One 7.39 mL (0.25 oz) mascara; one product within the personal makeup collection.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "makeup-remover",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "makeup-remover-target-us-15041844",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-15041844",
+          "displayName": "Sensitive Ultra-Soft Makeup Remover Cleansing Towelettes - Unscented - 25ct - up&up",
+          "offerUnitDescription": "Retailer package as historically named: Sensitive Ultra-Soft Makeup Remover Cleansing Towelettes - Unscented - 25ct - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "makeup-remover-target-us-39599037",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-39599037",
+          "displayName": "Garnier SkinActive Micellar Cleansing Water, 13.5 fl oz",
+          "offerUnitDescription": "One 13.5 fl oz bottle of original micellar cleansing water.",
+          "priority": 2
+        },
+        {
+          "linkId": "makeup-remover-target-us-49109399",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-49109399",
+          "displayName": "Garnier SkinActive Waterproof Micellar Cleansing Water, 13.5 fl oz",
+          "offerUnitDescription": "One 13.5 fl oz bottle of waterproof-makeup remover.",
+          "priority": 3
+        },
+        {
+          "linkId": "makeup-remover-target-us-76628579",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-76628579",
+          "displayName": "Simple Micellar Cleansing Water, Unscented, 13.5 fl oz",
+          "offerUnitDescription": "One 13.5 fl oz bottle of micellar cleansing water.",
+          "priority": 4
+        },
+        {
+          "linkId": "makeup-remover-amazon-us-b017pcgabi",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B017PCGABI",
+          "displayName": "Garnier Micellar Cleansing Water, All-in-1 Hydrating, 13.5 fl oz",
+          "offerUnitDescription": "One 13.5 fl oz (400 mL) bottle; one catalog container.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "mirror-handheld",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "mirror-handheld-target-us-1001914799",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1001914799",
+          "displayName": "Infinity LED Compact Mirror with Strip Light, Bifold Wireless Compact Mirror",
+          "offerUnitDescription": "Retailer package as historically named: Infinity LED Compact Mirror with Strip Light, Bifold Wireless Compact Mirror. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "moisturizer",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "moisturizer-amazon-us-b00ttd9brc",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00TTD9BRC",
+          "displayName": "CeraVe Moisturizing Cream (19 oz)",
+          "offerUnitDescription": "One 19 oz container of face and body moisturizing cream.",
+          "priority": 1
+        },
+        {
+          "linkId": "moisturizer-target-us-15083630",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-15083630",
+          "displayName": "CeraVe Daily Moisturizing Face and Body Lotion for Normal to Dry Skin - 8 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: CeraVe Daily Moisturizing Face and Body Lotion for Normal to Dry Skin - 8 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "moisturizer-target-us-80038093",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-80038093",
+          "displayName": "Vanicream Daily Facial Moisturizer, Unscented, 3 fl oz",
+          "offerUnitDescription": "One 3 fl oz tube of facial moisturizer.",
+          "priority": 3
+        },
+        {
+          "linkId": "moisturizer-target-us-88452186",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88452186",
+          "displayName": "Neutrogena Hydro Boost Fragrance-Free Gel Cream, 1.7 fl oz",
+          "offerUnitDescription": "One 1.7 fl oz container of face moisturizer.",
+          "priority": 4
+        },
+        {
+          "linkId": "moisturizer-target-us-89311327",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89311327",
+          "displayName": "POND'S Hydra Active Gel Face Moisturizer, 3.4 oz",
+          "offerUnitDescription": "One 3.4 oz container of face moisturizer.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "mouthwash",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "mouthwash-target-us-18787356",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-18787356",
+          "displayName": "Crest Pro-Health Alcohol-Free Mouthwash, 33.8 fl oz",
+          "offerUnitDescription": "One 33.8 fl oz (1 L) bottle of alcohol-free mouthwash, not a multipack.",
+          "priority": 1
+        },
+        {
+          "linkId": "mouthwash-target-us-11046546",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-11046546",
+          "displayName": "TheraBreath Fresh Breath Mouthwash, Mild Mint, 16 fl oz",
+          "offerUnitDescription": "One 16 fl oz bottle of mouthwash.",
+          "priority": 2
+        },
+        {
+          "linkId": "mouthwash-target-us-94875961",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94875961",
+          "displayName": "Listerine Total Care Alcohol-Free Extra Mild Mouthwash, 500 mL",
+          "offerUnitDescription": "One 500 mL bottle of fluoride mouthwash.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "nail-clippers",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "nail-clippers-amazon-us-b000f35r00",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B000F35R00",
+          "displayName": "Seki Edge SS-106 Stainless Steel Fingernail Clipper",
+          "offerUnitDescription": "One stainless steel fingernail clipper.",
+          "priority": 1
+        },
+        {
+          "linkId": "nail-clippers-target-us-13967414",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13967414",
+          "displayName": "Trim Stainless Steel Fingernail & Toenail Clipper Pack - 2pc",
+          "offerUnitDescription": "Retailer package as historically named: Trim Stainless Steel Fingernail & Toenail Clipper Pack - 2pc. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "nail-clippers-target-us-75664973",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-75664973",
+          "displayName": "up&up Toenail Clipper",
+          "offerUnitDescription": "One toenail clipper; no fingernail clipper included.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "nail-file",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "nail-file-target-us-76557317",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-76557317",
+          "displayName": "Trim Emery Boards Nail File - 20ct",
+          "offerUnitDescription": "Retailer package as historically named: Trim Emery Boards Nail File - 20ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "nail-file-target-us-79960784",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-79960784",
+          "displayName": "Tweezerman Nail Files, Black",
+          "offerUnitDescription": "One retail nail-file pack; confirm the included file count before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "nail-file-target-us-80139165",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-80139165",
+          "displayName": "Olive & June Nail Files, 3 pack",
+          "offerUnitDescription": "One retail pack containing 3 nail files; represents 3 individual catalog files.",
+          "priority": 3
+        },
+        {
+          "linkId": "nail-file-amazon-us-b00qdrhmve",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00QDRHMVE",
+          "displayName": "Bona Fide Beauty Czech Glass Nail File with Case, Aqua",
+          "offerUnitDescription": "One glass nail file with hard case; one catalog file.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "q-tips",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "q-tips-target-us-11223527",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-11223527",
+          "displayName": "Q-Tips Cotton Swabs - 500ct",
+          "offerUnitDescription": "Retailer package as historically named: Q-Tips Cotton Swabs - 500ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "q-tips-amazon-us-b09541p9wh",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B09541P9WH",
+          "displayName": "Amazon Essentials Cotton Swabs, 500 Count",
+          "offerUnitDescription": "One pack of 500 cotton swabs.",
+          "priority": 2
+        },
+        {
+          "linkId": "q-tips-target-us-11031085",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-11031085",
+          "displayName": "up&up Travel Cotton Swabs, 50 count",
+          "offerUnitDescription": "One travel container with 50 cotton swabs.",
+          "priority": 3
+        },
+        {
+          "linkId": "q-tips-target-us-11031089",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-11031089",
+          "displayName": "up&up Cotton Swabs, 500 count",
+          "offerUnitDescription": "One 500-swab package; this is one catalog pack.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "razor",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "razor-target-us-92799990",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92799990",
+          "displayName": "Schick Hydro Silk 5 Ultra Sensitive Disposable Razor - 2ct",
+          "offerUnitDescription": "Retailer package as historically named: Schick Hydro Silk 5 Ultra Sensitive Disposable Razor - 2ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "razor-target-us-15357108",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-15357108",
+          "displayName": "Gillette Fusion5 ProGlide Razor, 1 handle and 2 refills",
+          "offerUnitDescription": "One starter pack: one razor handle and two blade cartridges; shaving cream is not included.",
+          "priority": 2
+        },
+        {
+          "linkId": "razor-target-us-87364909",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87364909",
+          "displayName": "Billie Razor Starter Kit, Waterpark",
+          "offerUnitDescription": "One handle, magnetic holder and two blade cartridges; no shaving cream or travel case.",
+          "priority": 3
+        },
+        {
+          "linkId": "razor-amazon-us-b017bgllna",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B017BGLLNA",
+          "displayName": "Gillette Fusion ProGlide Razor with FlexBall Handle + 2 Blade Refills",
+          "offerUnitDescription": "One razor handle and two blade cartridges, no shaving cream; one catalog collection.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "robe",
+      "itemVersion": 6,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "robe-amazon-us-b0dbdz1ngt",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07N2V7VDM",
+          "displayName": "NY Threads Hooded Robe, Black, S–M",
+          "offerUnitDescription": "One hooded fleece bathrobe. Confirm the selected color and size.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "shampoo",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "shampoo-target-us-13926267",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13926267",
+          "displayName": "OGX Renewing + Argan Oil of Morocco Hydrating Hair Shampoo - 13 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: OGX Renewing + Argan Oil of Morocco Hydrating Hair Shampoo - 13 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "shampoo-target-us-83384721",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-83384721",
+          "displayName": "Native Citrus & Herbal Musk Shampoo, 16.5 fl oz",
+          "offerUnitDescription": "One 16.5 fl oz shampoo bottle; conditioner is separate.",
+          "priority": 2
+        },
+        {
+          "linkId": "shampoo-amazon-us-b0048f5ato",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0048F5ATO",
+          "displayName": "OGX Renewing + Argan Oil of Morocco Shampoo, 13 fl oz",
+          "offerUnitDescription": "One 13 fl oz bottle; one catalog container.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "shaving-cream",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "shaving-cream-target-us-13404207",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13404207",
+          "displayName": "Aveeno Therapeutic Shave Gel - 7oz",
+          "offerUnitDescription": "Retailer package as historically named: Aveeno Therapeutic Shave Gel - 7oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "shaving-cream-target-us-92698146",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92698146",
+          "displayName": "Gillette Foamy Sensitive Shaving Foam, 14 oz",
+          "offerUnitDescription": "One 14 oz aerosol can of shaving foam.",
+          "priority": 2
+        },
+        {
+          "linkId": "shaving-cream-target-us-94877896",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94877896",
+          "displayName": "Native Sweet Peach & Nectar Shave Cream, 7.6 fl oz",
+          "offerUnitDescription": "One 7.6 fl oz container of shave cream.",
+          "priority": 3
+        },
+        {
+          "linkId": "shaving-cream-amazon-us-b0000536ey",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0000536EY",
+          "displayName": "Aveeno Therapeutic Shave Gel, Fragrance-Free, 7 oz",
+          "offerUnitDescription": "One 7 oz can of shave gel; one catalog container.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "shower-caddy",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "shower-caddy-target-us-94904135",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94904135",
+          "displayName": "Room Essentials Dorm Mesh Shower Caddy, Gray",
+          "offerUnitDescription": "One dark gray portable mesh shower caddy with carrying handles and exterior pockets.",
+          "priority": 1
+        },
+        {
+          "linkId": "shower-caddy-amazon-us-b00mgb4yrq",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00MGB4YRQ",
+          "displayName": "Attmu Mesh Shower Caddy, Black, 9 Compartments",
+          "offerUnitDescription": "One mesh shower caddy with eight outer pockets and one center compartment.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "shower-shoes",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "shower-shoes-target-us-1007267284",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1007267284",
+          "displayName": "Feelgoodz Bonsai Shower Slides - Waterproof, Non-Slip, and Sustainably Made Black",
+          "offerUnitDescription": "Retailer package as historically named: Feelgoodz Bonsai Shower Slides - Waterproof, Non-Slip, and Sustainably Made Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "sunscreen",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "sunscreen-target-us-80839016",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-80839016",
+          "displayName": "Neutrogena Beach Defense Sunscreen Lotion - SPF 70 - 6.7 fl oz",
+          "offerUnitDescription": "One 6.7 fl oz bottle of SPF 70 sunscreen lotion, not a multipack.",
+          "priority": 1
+        },
+        {
+          "linkId": "sunscreen-target-us-89164410",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89164410",
+          "displayName": "Vacation Classic Lotion SPF 50 Sunscreen, 6 fl oz",
+          "offerUnitDescription": "One 6 fl oz sunscreen bottle.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "toiletry-bag",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "toiletry-bag-amazon-us-b07sl2rkjk",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07SL2RKJK",
+          "displayName": "BAGSMART Toiletry Bag Travel Bag with Hanging Hook, Black Medium",
+          "offerUnitDescription": "Retailer package as historically named: BAGSMART Toiletry Bag Travel Bag with Hanging Hook, Black Medium. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "toiletry-bag-target-us-75661012",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-75661012",
+          "displayName": "SWISSGEAR Toiletry Bag, Heather Gray",
+          "offerUnitDescription": "One toiletry bag; toiletries are not included.",
+          "priority": 2
+        },
+        {
+          "linkId": "toiletry-bag-target-us-84691956",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-84691956",
+          "displayName": "Kipling Agot Toiletry Bag, Black Noir",
+          "offerUnitDescription": "One toiletry bag; toiletries are not included.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "toothbrush",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "toothbrush-target-us-14898224",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14898224",
+          "displayName": "Oral-B Healthy Clean Soft Bristle Manual Toothbrush - 1ct",
+          "offerUnitDescription": "Retailer package as historically named: Oral-B Healthy Clean Soft Bristle Manual Toothbrush - 1ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "toothbrush-target-us-14667204",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14667204",
+          "displayName": "Colgate Extra Clean Manual Toothbrush, Soft, 1 count",
+          "offerUnitDescription": "One manual toothbrush; not a multipack.",
+          "priority": 2
+        },
+        {
+          "linkId": "toothbrush-target-us-88947617",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88947617",
+          "displayName": "up&up Deep Clean Soft Toothbrushes, 10 count",
+          "offerUnitDescription": "One ten-toothbrush pack; counts as ten catalog toothbrushes, not one.",
+          "priority": 3
+        },
+        {
+          "linkId": "toothbrush-target-us-92283171",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92283171",
+          "displayName": "Colgate Total Active Prevention Foaming Soft Toothbrushes, 2 count",
+          "offerUnitDescription": "One pack containing two manual toothbrushes; counts as two catalog toothbrushes.",
+          "priority": 4
+        },
+        {
+          "linkId": "electric-toothbrush-target-us-50838874",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-50838874",
+          "displayName": "Oral-B Pro 1000 Electric Power Rechargeable Battery Toothbrush - White",
+          "offerUnitDescription": "Retailer package as historically named: Oral-B Pro 1000 Electric Power Rechargeable Battery Toothbrush - White. Confirm the selected size and included pieces before purchase.",
+          "priority": 5
+        },
+        {
+          "linkId": "toothbrush-amazon-us-b09n1zn1v3",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B09N1ZN1V3",
+          "displayName": "Philips Sonicare ProtectiveClean 5100 Gum Health Electric Toothbrush HX6850/60, 3 Piece Set",
+          "offerUnitDescription": "Retailer package as named: Sonicare ProtectiveClean 5100 Gum Health toothbrush, 3 Piece Set. Confirm the included pieces before purchase.",
+          "priority": 6
+        },
+        {
+          "linkId": "electric-toothbrush-target-us-83388576",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-83388576",
+          "displayName": "Philips Sonicare 2100 Rechargeable Toothbrush HX3661/04, White",
+          "offerUnitDescription": "One handle, one C1 Simply Clean brush head and one USB charger; wall power adapter and travel case are not included.",
+          "priority": 7
+        },
+        {
+          "linkId": "electric-toothbrush-target-us-94823686",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94823686",
+          "displayName": "Oral-B Pro 500+ Electric Toothbrush, Lavender",
+          "offerUnitDescription": "One handle, two brush heads (Precision Clean and Sensitive Gum Care) and one charging base.",
+          "priority": 8
+        },
+        {
+          "linkId": "electric-toothbrush-target-us-95199969",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-95199969",
+          "displayName": "Philips Sonicare 4100 Rechargeable Toothbrush, New Model, White",
+          "offerUnitDescription": "One 4100-series handle, one C2 Optimal Plaque Control brush head and one charger; wall power adapter is not included.",
+          "priority": 9
+        },
+        {
+          "linkId": "electric-toothbrush-amazon-us-b078gvdb19",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B078GVDB19",
+          "displayName": "Philips Sonicare ProtectiveClean 4100 Rechargeable Electric Toothbrush, White",
+          "offerUnitDescription": "One rechargeable electric toothbrush.",
+          "priority": 10
+        }
+      ]
+    },
+    {
+      "itemId": "toothpaste",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "toothpaste-target-us-87069459",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87069459",
+          "displayName": "Crest + Scope Outlast Complete Whitening Toothpaste, Mint - 5.4 oz",
+          "offerUnitDescription": "Retailer package as historically named: Crest + Scope Outlast Complete Whitening Toothpaste, Mint - 5.4 oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "toothpaste-target-us-13773793",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13773793",
+          "displayName": "Colgate Total Active Prevention Whitening Mint Toothpaste, 5.1 oz",
+          "offerUnitDescription": "One 5.1 oz toothpaste tube.",
+          "priority": 2
+        },
+        {
+          "linkId": "toothpaste-target-us-21464628",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-21464628",
+          "displayName": "Colgate Cavity Protection Fluoride Toothpaste, 8 oz",
+          "offerUnitDescription": "One 8 oz toothpaste tube.",
+          "priority": 3
+        },
+        {
+          "linkId": "toothpaste-amazon-us-b07mgc24kh",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07MGC24KH",
+          "displayName": "Crest Complete Whitening + Scope Toothpaste, Mint, 5.4 oz, 3 Pack",
+          "offerUnitDescription": "One pack of three 5.4 oz tubes; three catalog tubes (default two).",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "towel-wrap",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "towel-wrap-target-us-91792315",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91792315",
+          "displayName": "Kitsch Extra Large Quick-Dry Hair Towel Wrap - Terracotta Checker",
+          "offerUnitDescription": "Retailer package as historically named: Kitsch Extra Large Quick-Dry Hair Towel Wrap - Terracotta Checker. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "towel-wrap-amazon-us-b08s31rwbk",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08S31RWBK",
+          "displayName": "Hicober Microfiber Hair Towel Wrap, 3 Pack, Blue/Grey/Pink",
+          "offerUnitDescription": "Retailer package as historically named: Hicober Microfiber Hair Towel Wrap, 3 Pack, Blue/Grey/Pink. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "travel-soap-case",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "travel-soap-case-target-us-92196213",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92196213",
+          "displayName": "up&up Bar Soap Travel Case, Blue",
+          "offerUnitDescription": "One blue plastic travel case with a latch for a bar of soap.",
+          "priority": 1
+        },
+        {
+          "linkId": "travel-soap-case-amazon-us-b0fd912xrz",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0FD912XRZ",
+          "displayName": "Coghlan's Soap Holder, Plastic Travel Soap Case with Snap-Lock Lid",
+          "offerUnitDescription": "One plastic travel case for one bar of soap, soap not included; one catalog case.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "tweezers",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "tweezers-target-us-77640587",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-77640587",
+          "displayName": "Revlon Expert Tweezer - Slant Tip - 1ct",
+          "offerUnitDescription": "Retailer package as historically named: Revlon Expert Tweezer - Slant Tip - 1ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "tweezers-amazon-us-b0000532a2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0000532A2",
+          "displayName": "REVLON Expert Slant Tweezer, Stainless Steel, 1 Count",
+          "offerUnitDescription": "Retailer package as historically named: REVLON Expert Slant Tweezer, Stainless Steel, 1 Count. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "tweezers-target-us-76487811",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-76487811",
+          "displayName": "Tweezerman Slant Tweezer, Pretty in Pink",
+          "offerUnitDescription": "One slant-tip tweezer; not a grooming kit.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "washcloths",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "washcloths-target-us-81107100",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81107100",
+          "displayName": "6pk Washcloth Set White - Room Essentials",
+          "offerUnitDescription": "Retailer package as historically named: 6pk Washcloth Set White - Room Essentials. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "washcloths-amazon-us-b007jcha6e",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B007JCHA6E",
+          "displayName": "Utopia Towels 24 Pack Cotton Washcloths Set, White, 12 x 12 in",
+          "offerUnitDescription": "Retailer package as historically named: Utopia Towels 24 Pack Cotton Washcloths Set, White, 12 x 12 in. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "washcloths-target-us-1012626334",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1012626334",
+          "displayName": "Room Essentials Antimicrobial Washcloths, Black, 8 pack",
+          "offerUnitDescription": "One eight-washcloth pack; counts as eight catalog washcloths.",
+          "priority": 3
+        }
+      ]
+    }
+  ]
+}

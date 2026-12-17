@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 2,
+  "categoryId": "clothing_laundry",
+  "affiliateRevision": 24,
+  "catalogRevision": 18,
+  "items": [
+    {
+      "itemId": "belt",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "belt-target-us-89662432",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89662432",
+          "displayName": "Goodfellow Reversible Belt, Brown, XL",
+          "offerUnitDescription": "Retailer package as historically named: Men's Two-in-One Reversible Dress Belt - Goodfellow & Co Brown. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "bras",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "bras-target-us-94810115",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94810115",
+          "displayName": "Women's Seamless Medium Support Racerback Sports Bra - All In Motion True White",
+          "offerUnitDescription": "Retailer package as historically named: Women's Seamless Medium Support Racerback Sports Bra - All In Motion True White. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "casual-shoes",
+      "itemVersion": 4,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "dress-clothes",
+      "itemVersion": 4,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "dress-shirts-blouses",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "dress-shoes",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "dress-shoes-target-us-94566341",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94566341",
+          "displayName": "Men's Leo Dress Shoes - Goodfellow & Co Black",
+          "offerUnitDescription": "Retailer package as historically named: Men's Leo Dress Shoes - Goodfellow & Co Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "drying-rack",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "drying-rack-target-us-91561925",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91561925",
+          "displayName": "Household Essentials Foldable Expandable Clothes Drying Rack",
+          "offerUnitDescription": "Retailer package as historically named: Household Essentials Foldable Expandable Clothes Drying Rack. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "drying-rack-amazon-us-b00h7p1gpo",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00H7P1GPO",
+          "displayName": "Amazon Basics Foldable Portable Clothes Drying Rack for Indoor Air Drying White",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics Foldable Portable Clothes Drying Rack for Indoor Air Drying White. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "fabric-softener",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "fabric-softener-target-us-79390104",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-79390104",
+          "displayName": "Bounce Outdoor Fresh Fabric Softener Dryer Sheets 60ct",
+          "offerUnitDescription": "Retailer package as historically named: Bounce Outdoor Fresh Fabric Softener Dryer Sheets 60ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "fabric-softener-amazon-us-b003fulbq4",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B003FULBQ4",
+          "displayName": "Bounce Fabric Softener Sheets Outdoor Fresh Scent 240 Count",
+          "offerUnitDescription": "Retailer package as historically named: Bounce Fabric Softener Sheets Outdoor Fresh Scent 240 Count. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "fabric-softener-target-us-14953053",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14953053",
+          "displayName": "Bounce Free & Gentle Dryer Sheets, 240 count",
+          "offerUnitDescription": "One box containing 240 dryer sheets; not laundry detergent.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "gloves",
+      "itemVersion": 4,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "hangers",
+      "itemVersion": 6,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hangers-amazon-us-b00fxnaaw2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00FXNAAW2",
+          "displayName": "Amazon Basics Slim Velvet Non-Slip Space Saving Clothes Hangers - Black 50-Pack",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics Slim Velvet Non-Slip Space Saving Clothes Hangers - Black 50-Pack. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "hangers-target-us-83546955",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-83546955",
+          "displayName": "Brightroom Flocked Suit Hangers, white, 30 pack",
+          "offerUnitDescription": "Thirty individual velvet-flocked hangers; catalog quantity 30, not one hanger; non-swivel hooks.",
+          "priority": 2
+        },
+        {
+          "linkId": "cascading-hangers-target-us-89255648",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89255648",
+          "displayName": "Brightroom Five-Tier Pant Hangers, wood/black, 2 pack",
+          "offerUnitDescription": "Two individual five-tier pant hangers; catalog quantity 2. Each hanger has five bars.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "iron-steamer",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "iron-steamer-target-us-95012130",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-95012130",
+          "displayName": "BLACK+DECKER Foldable Steamer White",
+          "offerUnitDescription": "One handheld garment steamer, not an iron, with a fabric brush and a lint brush.",
+          "priority": 1
+        },
+        {
+          "linkId": "iron-steamer-amazon-us-b0cxf6p3fm",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0CXF6P3FM",
+          "displayName": "BLACK+DECKER Easy Store Pro Foldable Garment Steamer (GS0311-0PD)",
+          "offerUnitDescription": "One handheld foldable garment steamer; one catalog steamer.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "ironing-board",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "ironing-board-target-us-92241777",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92241777",
+          "displayName": "Household Essentials Tabletop High-Quality Compact Ironing Board with Iron Rest Black with Gray Cover",
+          "offerUnitDescription": "Retailer package as historically named: Household Essentials Tabletop High-Quality Compact Ironing Board with Iron Rest Black with Gray Cover. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "jeans-pants",
+      "itemVersion": 4,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "laundry-basket",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "laundry-basket-target-us-83279841",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-83279841",
+          "displayName": "Collapsible Hamper Gray - Brightroom",
+          "offerUnitDescription": "One collapsible hamper with a lid, a removable liner and two carry handles.",
+          "priority": 1
+        },
+        {
+          "linkId": "laundry-bag-target-us-83794863",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-83794863",
+          "displayName": "Backpack Laundry Bag Textured Gray - Brightroom",
+          "offerUnitDescription": "Retailer package as historically named: Backpack Laundry Bag Textured Gray - Brightroom. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "laundry-bag-amazon-us-b08r7fp1ht",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08R7FP1HT",
+          "displayName": "Dalykate Backpack Laundry Bag with Shoulder Straps and Mesh Pocket",
+          "offerUnitDescription": "Retailer package as historically named: Dalykate Backpack Laundry Bag with Shoulder Straps and Mesh Pocket. Confirm the selected size and included pieces before purchase.",
+          "priority": 3
+        },
+        {
+          "linkId": "laundry-bag-target-us-89700564",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89700564",
+          "displayName": "Brightroom Canvas-Look Backpack Laundry Bag, cream, 50 L",
+          "offerUnitDescription": "One 50-liter backpack laundry bag with drawstring and front zip pocket; polypropylene/polyester, not linen.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "laundry-detergent",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "laundry-detergent-target-us-50225561",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-50225561",
+          "displayName": "Tide Pods Free & Gentle HE Laundry Detergent Pacs - 42ct/31oz",
+          "offerUnitDescription": "Retailer package as historically named: Tide Pods Free & Gentle HE Laundry Detergent Pacs - 42ct/31oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "laundry-detergent-amazon-us-b0bjmv9bxj",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0BJMV9BXJ",
+          "displayName": "Tide PODS Laundry Detergent Pacs Spring Meadow Scent 112 Count",
+          "offerUnitDescription": "Retailer package as historically named: Tide PODS Laundry Detergent Pacs Spring Meadow Scent 112 Count. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "laundry-detergent-target-us-13054882",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13054882",
+          "displayName": "Tide Free & Gentle HE Liquid Laundry Detergent, 84 fl oz",
+          "offerUnitDescription": "One 84 fl oz bottle; label advertises 64 medium loads, not 64 full HE loads.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "light-jacket",
+      "itemVersion": 4,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "lint-roller",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "lint-roller-target-us-47983246",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-47983246",
+          "displayName": "Scotch-Brite Lint Roller - 3pk/300 Sheets",
+          "offerUnitDescription": "Retailer package as historically named: Scotch-Brite Lint Roller - 3pk/300 Sheets. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "lint-roller-amazon-us-b07cq2pqw4",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07CQ2PQW4",
+          "displayName": "Scotch-Brite Everyday Clean Lint Roller, 3-Pack (300 Sheets Total)",
+          "offerUnitDescription": "Three lint rollers with 300 sheets in total.",
+          "priority": 2
+        },
+        {
+          "linkId": "lint-roller-target-us-15732119",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-15732119",
+          "displayName": "Scotch-Brite Lint Rollers, 2-pack / 200 sheets",
+          "offerUnitDescription": "Two handled lint rollers, 100 sheets per roller; the pack represents two catalog lint rollers.",
+          "priority": 3
+        },
+        {
+          "linkId": "lint-roller-target-us-83938606",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-83938606",
+          "displayName": "up&up Lint Roller, 100 Sheets",
+          "offerUnitDescription": "One lint roller with handle and 100 adhesive sheets; not a refill-only pack.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "mesh-laundry-bags",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "mesh-laundry-bags-target-us-87280755",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87280755",
+          "displayName": "3pk Mesh Wash Bags White - Brightroom",
+          "offerUnitDescription": "Retailer package as historically named: 3pk Mesh Wash Bags White - Brightroom. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "mesh-laundry-bags-amazon-us-b07q42wq8k",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07Q42WQ8K",
+          "displayName": "BAGAIL Mesh Laundry Bags for Intimates Lingerie and Delicates 7 Set",
+          "offerUnitDescription": "Retailer package as historically named: BAGAIL Mesh Laundry Bags for Intimates Lingerie and Delicates 7 Set. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "pajamas",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "pajamas-target-us-90471473",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90471473",
+          "displayName": "Women's Cloud Knit Modal Short Sleeve Notch Collar Top and Shorts Pajama Set - Auden",
+          "offerUnitDescription": "Retailer package as historically named: Women's Cloud Knit Modal Short Sleeve Notch Collar Top and Shorts Pajama Set - Auden. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "pajamas-target-us-90479782",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90479782",
+          "displayName": "Auden Cloud Knit Modal Short-Sleeve Notch-Collar Top & Shorts Pajama Set — Black L",
+          "offerUnitDescription": "One two-piece sleepwear set: one short-sleeve button-front top and one pair of shorts; no long pants.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "quarters-roll",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "rain-boots",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "rain-boots-target-us-81920225",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81920225",
+          "displayName": "Women's Chelsea Rain Boots - A New Day",
+          "offerUnitDescription": "Retailer package as historically named: Women's Chelsea Rain Boots - A New Day. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "rain-jacket",
+      "itemVersion": 4,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "sandals",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "sandals-target-us-94944472",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94944472",
+          "displayName": "Fiona Wide Slides, Black, 7W - A New Day",
+          "offerUnitDescription": "Retailer package as historically named: Women's Wide Width Fiona Slide Sandals - A New Day Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "scarf",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "scarf-target-us-94163887",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94163887",
+          "displayName": "Wrapables Solid Color Warm Winter Knit Infinity Scarf, Soft Gray",
+          "offerUnitDescription": "Retailer package as historically named: Wrapables Solid Color Warm Winter Knit Infinity Scarf, Soft Gray. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "sewing-kit",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "sewing-kit-target-us-84263453",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-84263453",
+          "displayName": "Dritz Denim Sewing Kit Navy",
+          "offerUnitDescription": "Retailer package as historically named: Dritz Denim Sewing Kit Navy. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "sewing-kit-target-us-81535760",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81535760",
+          "displayName": "Fiskars 27-Piece Travel Sewing Kit with Case",
+          "offerUnitDescription": "One 27-piece travel sewing kit with case, scissors, needles and thread.",
+          "priority": 2
+        },
+        {
+          "linkId": "sewing-kit-target-us-95046223",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-95046223",
+          "displayName": "Singer Mini Sew Essentials 95-Piece Sewing Kit",
+          "offerUnitDescription": "One 95-piece sewing kit with compact divided case; supplies are not 95 separate catalog kits.",
+          "priority": 3
+        },
+        {
+          "linkId": "sewing-kit-amazon-us-b098mb2skh",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B098MB2SKH",
+          "displayName": "Dritz Denim Sewing Kit, Navy",
+          "offerUnitDescription": "One compact sewing kit in a zip case; one catalog kit.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "shoe-rack",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "shoe-rack-target-us-87374527",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87374527",
+          "displayName": "Small Space Metal Shoe Rack Black - Brightroom",
+          "offerUnitDescription": "Retailer package as historically named: Small Space Metal Shoe Rack Black - Brightroom. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "shoe-rack-amazon-us-b08576rhn4",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08576RHN4",
+          "displayName": "Simple Houseware 3-Tier Shoe Rack Storage Organizer Grey",
+          "offerUnitDescription": "Retailer package as historically named: Simple Houseware 3-Tier Shoe Rack Storage Organizer Grey. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "shorts",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "shorts-target-us-92160530",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-92160530",
+          "displayName": "Men's 11-inch Cargo Shorts - Goodfellow & Co",
+          "offerUnitDescription": "Retailer package as historically named: Men's 11-inch Cargo Shorts - Goodfellow & Co. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "shorts-target-us-1010419156",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1010419156",
+          "displayName": "All In Motion Women's Everyday Soft Ultra High-Rise Bike Shorts, 6-inch",
+          "offerUnitDescription": "One pair of 6-inch bike-style shorts, counted as one garment; not a multipack.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "slippers",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "slippers-amazon-us-b08kxkfsjf",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08KXKFSJF",
+          "displayName": "Evshine Memory Foam Fuzzy House Slippers for Women",
+          "offerUnitDescription": "One pair of women's memory foam house slippers.",
+          "priority": 1
+        },
+        {
+          "linkId": "slippers-target-us-82573831",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-82573831",
+          "displayName": "RockDove Men’s Original Two-Tone Memory Foam Slide Slippers",
+          "offerUnitDescription": "One pair of slippers; linked US men’s 7–8 Medium, dark gray/blue.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "sneakers",
+      "itemVersion": 3,
+      "availability": "disabled",
+      "links": []
+    },
+    {
+      "itemId": "snow-boots",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "snow-boots-target-us-1005040494",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1005040494",
+          "displayName": "MUK LUKS Laurel Boots, Grey, 6W",
+          "offerUnitDescription": "Retailer package as historically named: MUK LUKS Women's Laurel Winter Boots Grey. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "socks",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "socks-target-us-53448093",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-53448093",
+          "displayName": "Hanes Premium Men's X-Temp Breathable Ankle Socks 6pk - Black 6-12",
+          "offerUnitDescription": "Retailer package as historically named: Hanes Premium Men's X-Temp Breathable Ankle Socks 6pk - Black 6-12. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "socks-target-us-78431375",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-78431375",
+          "displayName": "All in Motion Cushioned No-Show Socks — 6 Pairs, White",
+          "offerUnitDescription": "One retail pack containing six matched pairs of no-show socks.",
+          "priority": 2
+        },
+        {
+          "linkId": "socks-target-us-78786950",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-78786950",
+          "displayName": "Fruit of the Loom Cushioned Ankle Socks — 6 Pairs, Black",
+          "offerUnitDescription": "One retail pack containing six matched pairs of ankle socks.",
+          "priority": 3
+        },
+        {
+          "linkId": "socks-target-us-91838311",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91838311",
+          "displayName": "Hanes Absolute Comfort Cushioned Crew Socks, 3 Pairs, Charcoal Gray/Gray/Black, 6–12",
+          "offerUnitDescription": "One retail pack of three pairs of cushioned crew socks; selected size 6–12 and Charcoal Gray/Gray/Black colors.",
+          "priority": 4
+        },
+        {
+          "linkId": "socks-target-us-93246935",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93246935",
+          "displayName": "Hanes Absolute Active Ankle Socks — 4 Pairs",
+          "offerUnitDescription": "One retail pack containing four matched pairs of ankle socks.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "stain-remover",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "stain-remover-target-us-13054701",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13054701",
+          "displayName": "Tide To Go Stain Remover Pen - 1ct/0.33 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: Tide To Go Stain Remover Pen - 1ct/0.33 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "stain-remover-amazon-us-b01bunhfas",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01BUNHFAS",
+          "displayName": "OxiClean Odor Blasters Versatile Odor and Laundry Stain Remover Powder, 5 lb",
+          "offerUnitDescription": "Retailer package as historically named: OxiClean Odor Blasters Versatile Odor and Laundry Stain Remover Powder, 5 lb. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "stain-remover-target-us-12972708",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-12972708",
+          "displayName": "Shout Triple-Acting Laundry Stain Remover Spray, 22 fl oz",
+          "offerUnitDescription": "One 22 fl oz trigger-spray bottle of laundry pretreatment.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "sun-hat",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "sun-hat-target-us-91021686",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91021686",
+          "displayName": "SUN CUBE Wide Brim Sun Hat Adults UPF 50+ - Tan",
+          "offerUnitDescription": "Retailer package as historically named: SUN CUBE Wide Brim Sun Hat Adults UPF 50+ - Tan. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "sunglasses",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "sunglasses-target-us-90282201",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90282201",
+          "displayName": "Men's Round Metal Sunglasses - Goodfellow & Co Gray/Gold",
+          "offerUnitDescription": "Retailer package as historically named: Men's Round Metal Sunglasses - Goodfellow & Co Gray/Gold. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "sunglasses-amazon-us-b07c34djvq",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07C34DJVQ",
+          "displayName": "SOJOS Small Round Polarized Sunglasses, UV400, Havana/Grey (SJ1014)",
+          "offerUnitDescription": "One pair of sunglasses; one catalog pair.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "sweaters",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "swimsuit",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "swimsuit-target-us-94719555",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94719555",
+          "displayName": "Men's 5-inch Swim Trunks with Boxer Brief Liner - Goodfellow & Co Blue S",
+          "offerUnitDescription": "Retailer package as historically named: Men's 5-inch Swim Trunks with Boxer Brief Liner - Goodfellow & Co Blue S. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "t-shirts",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "t-shirts-target-us-54264873",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-54264873",
+          "displayName": "Men's Short Sleeve 4pk Crewneck T-Shirt - Goodfellow & Co Black S",
+          "offerUnitDescription": "Retailer package as historically named: Men's Short Sleeve 4pk Crewneck T-Shirt - Goodfellow & Co Black S. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "t-shirts-target-us-54244242",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-54244242",
+          "displayName": "Goodfellow & Co Short-Sleeve Crewneck T-Shirts, White, 4-Pack",
+          "offerUnitDescription": "Four individual cotton T-shirts; one pack represents four catalog garments. URL selects XXL; choose your size.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "thermal-layers",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "thermal-layers-target-us-93250864",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93250864",
+          "displayName": "Rocky Thermal Underwear for Men Long Johns Fleece Lined Set - White/Large",
+          "offerUnitDescription": "One two-piece fleece-lined set containing a shirt and pants. Catalog historical quantity does not establish whether its unit meant a garment or a complete set.",
+          "priority": 1
+        },
+        {
+          "linkId": "thermal-layers-target-us-1006430779",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1006430779",
+          "displayName": "Fruit of the Loom Men's Classic Thermal Top and Bottom Set — Natural M",
+          "offerUnitDescription": "One two-piece base-layer set: one crew-neck top and one bottom. Count as one set, not two sets.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "underwear",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "underwear-target-us-54191344",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-54191344",
+          "displayName": "Men's Boxer Briefs 5pk - Goodfellow & Co Black/Gray/Navy M",
+          "offerUnitDescription": "Retailer package as historically named: Men's Boxer Briefs 5pk - Goodfellow & Co Black/Gray/Navy M. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "winter-coat",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "winter-coat-target-us-93092729",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93092729",
+          "displayName": "Women's Puffer Jacket with Cozy Faux Fur - S.E.B. By Sebby Black Medium",
+          "offerUnitDescription": "Retailer package as historically named: Women's Puffer Jacket with Cozy Faux Fur - S.E.B. By Sebby Black Medium. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "winter-hat",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "winter-hat-target-us-84293609",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-84293609",
+          "displayName": "Arctic Gear Adult Winter Hat Acrylic/Wool Beanie",
+          "offerUnitDescription": "Retailer package as historically named: Arctic Gear Adult Winter Hat Acrylic/Wool Beanie. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "winter-hat-amazon-us-b002g9udy6",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B002G9UDY6",
+          "displayName": "Carhartt Knit Cuffed Beanie",
+          "offerUnitDescription": "Retailer package as historically named: Carhartt Knit Cuffed Beanie. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "workout-clothes",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "workout-clothes-target-us-93652227",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93652227",
+          "displayName": "Men's Short Sleeve Performance T-Shirt - All In Motion Black XXL",
+          "offerUnitDescription": "One workout T-shirt in the named size. This is one garment, not a complete workout outfit; the catalog historical unit remains unresolved.",
+          "priority": 1
+        },
+        {
+          "linkId": "workout-clothes-target-us-90609373",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90609373",
+          "displayName": "All In Motion Women's Everyday Soft Ultra High-Rise 7/8 Leggings — Black M",
+          "offerUnitDescription": "One pair of leggings, counted as one garment; no top included.",
+          "priority": 2
+        }
+      ]
+    }
+  ]
+}

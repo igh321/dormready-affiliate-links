@@ -1,0 +1,1057 @@
+{
+  "schemaVersion": 2,
+  "categoryId": "kitchen_dining",
+  "affiliateRevision": 24,
+  "catalogRevision": 18,
+  "items": [
+    {
+      "itemId": "air-fryer",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "air-fryer-amazon-us-b0815kjcm1",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0815KJCM1",
+          "displayName": "DASH Tasti-Crisp Air Fryer, 2.6 Quart, Black",
+          "offerUnitDescription": "One 2.6-quart air fryer; one catalog air fryer.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "aluminum-foil",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "aluminum-foil-target-us-14754557",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14754557",
+          "displayName": "Reynolds Wrap Standard Aluminum Foil - 75 sq ft",
+          "offerUnitDescription": "Retailer package as historically named: Reynolds Wrap Standard Aluminum Foil - 75 sq ft. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "aluminum-foil-amazon-us-b00m8zeaw4",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00M8ZEAW4",
+          "displayName": "Reynolds Wrap Heavy Duty Aluminum Foil Roll, 130 Sq. Ft.",
+          "offerUnitDescription": "Retailer package as historically named: Reynolds Wrap Heavy Duty Aluminum Foil Roll, 130 Sq. Ft.. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "aluminum-foil-target-us-14754559",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14754559",
+          "displayName": "Reynolds Wrap Heavy Duty Wide Aluminum Foil — 75 sq ft",
+          "offerUnitDescription": "One 75-square-foot heavy-duty roll, 18 inches wide; one catalog roll.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "blender",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "blender-target-us-11893664",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-11893664",
+          "displayName": "Hamilton Beach One Speed Single-Serve Blender - Black",
+          "offerUnitDescription": "Retailer package as historically named: Hamilton Beach One Speed Single-Serve Blender - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "blender-amazon-us-b00kvz27ua",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00KVZ27UA",
+          "displayName": "Hamilton Beach Personal Blender with 14 oz Travel Cup, Black (51101AG)",
+          "offerUnitDescription": "One personal blender with a 14 oz jar that doubles as a travel cup with lid; one catalog blender.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "bottle-opener",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "bottle-opener-amazon-us-b0001yh1a2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0001YH1A2",
+          "displayName": "OXO SteeL Stainless Steel Bottle and Can Opener",
+          "offerUnitDescription": "Retailer package as historically named: OXO SteeL Stainless Steel Bottle and Can Opener. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "bottle-opener-target-us-51471291",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-51471291",
+          "displayName": "OXO Die Cast Bottle Opener Silver",
+          "offerUnitDescription": "Retailer package as historically named: OXO Die Cast Bottle Opener Silver. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "can-opener",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "can-opener-target-us-13567839",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-13567839",
+          "displayName": "OXO Soft Handled Can Opener",
+          "offerUnitDescription": "Retailer package as historically named: OXO Soft Handled Can Opener. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "can-opener-amazon-us-b000079xw2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B000079XW2",
+          "displayName": "OXO Good Grips - Smooth Edge Can Opener",
+          "offerUnitDescription": "Retailer package as historically named: OXO Good Grips - Smooth Edge Can Opener. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "chip-clips",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "chip-clips-target-us-87892363",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87892363",
+          "displayName": "OXO 7pc Plastic Bag Clips Set",
+          "offerUnitDescription": "Retailer package as historically named: OXO 7pc Plastic Bag Clips Set. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "chip-clips-amazon-us-b09kfpc2xd",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B09KFPC2XD",
+          "displayName": "OXO Good Grips 8-Piece Bag Clip Set, Assorted",
+          "offerUnitDescription": "One 8-piece set (4 all-purpose clips, 3 cinch clips, 1 large clip); one catalog set.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "coffee-maker",
+      "itemVersion": 6,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "coffee-maker-target-us-93860862",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93860862",
+          "displayName": "Keurig K-Mini Go Single-Serve K-Cup Coffee Maker Warm Stone",
+          "offerUnitDescription": "One single-serve K-Cup pod coffee maker with a 42 oz reservoir.",
+          "priority": 1
+        },
+        {
+          "linkId": "coffee-maker-amazon-us-b07gv2s1gs",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07GV2S1GS",
+          "displayName": "Keurig K-Mini Single Serve K-Cup Pod Coffee Maker, Black",
+          "offerUnitDescription": "One single-serve pod coffee maker; one catalog coffee maker.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "cups",
+      "itemVersion": 2,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "cups-target-us-94962242",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94962242",
+          "displayName": "Room Essentials Recycled Polypro Tall Tumbler - Neutral Speckle",
+          "offerUnitDescription": "One tall reusable drinking cup; selected title/specification say 26 fl oz, while group URL says 28 fl oz.",
+          "priority": 2
+        },
+        {
+          "linkId": "cups-amazon-us-b07bj4ybrg",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07BJ4YBRG",
+          "displayName": "G.E.T. 8816-1-CL-EC Shatterproof Faceted Plastic Tumblers, 16 oz, Clear, Set of 4",
+          "offerUnitDescription": "One set of four 16 oz tumblers; four catalog cups, the default quantity.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "cutting-board",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "cutting-board-target-us-87712362",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87712362",
+          "displayName": "9\"x13\" Recycled Poly Essentials Cutting Board Vintage Cream - Figmint",
+          "offerUnitDescription": "One 9 x 13 inch plastic cutting board, not a set.",
+          "priority": 1
+        },
+        {
+          "linkId": "cutting-board-amazon-us-b0836229fz",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0836229FZ",
+          "displayName": "OXO Good Grips Plastic Everyday Cutting Board, about 9 x 13 in",
+          "offerUnitDescription": "One plastic cutting board (about 9 x 13 in); one catalog board.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "dish-rack",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "dish-rack-amazon-us-b00l9x6okc",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00L9X6OKC",
+          "displayName": "OXO Good Grips Foldaway Dish Rack",
+          "offerUnitDescription": "Retailer package as historically named: OXO Good Grips Foldaway Dish Rack. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "dish-rack-target-us-87713517",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87713517",
+          "displayName": "Small Steel Dish Drainer Brushed Nickel - Brightroom",
+          "offerUnitDescription": "Retailer package as historically named: Small Steel Dish Drainer Brushed Nickel - Brightroom. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "dish-rack-target-us-82184513",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-82184513",
+          "displayName": "OXO Compact Folding Dish Rack — Gray",
+          "offerUnitDescription": "One folding rack with removable utensil cup and integrated tray; listed footprint 21 by 15 inches.",
+          "priority": 3
+        },
+        {
+          "linkId": "dish-rack-target-us-91369878",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91369878",
+          "displayName": "Umbra UDry Dish Drying Rack and Mat - Charcoal",
+          "offerUnitDescription": "One drying rack with one microfiber drying mat. Open dimensions listed as 24 x 18 x 1.5 inches; the 18-inch title is not its full footprint.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "dish-soap",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "dish-soap-amazon-us-b09nf7rlyh",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B09NF7RLYH",
+          "displayName": "Dawn Ultra EZ-Squeeze Dish Soap, Original, 22 fl oz",
+          "offerUnitDescription": "One 22-fluid-ounce bottle of Original-scent Dawn Ultra EZ-Squeeze hand-dishwashing liquid; not a multipack.",
+          "priority": 1
+        },
+        {
+          "linkId": "dish-soap-target-us-89947207",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89947207",
+          "displayName": "Dawn Platinum Ez Squeeze Liquid Dish Soap Wild Jasmine - 24 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: Dawn Platinum Ez Squeeze Liquid Dish Soap Wild Jasmine - 24 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "dish-soap-target-us-78056165",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-78056165",
+          "displayName": "Palmolive Ultra Pure + Clear Dish Soap — Fragrance Free, 32.5 fl oz",
+          "offerUnitDescription": "One 32.5-fluid-ounce bottle of hand-dishwashing liquid.",
+          "priority": 3
+        },
+        {
+          "linkId": "dish-soap-target-us-87877055",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87877055",
+          "displayName": "Dawn Ultra Dishwashing Liquid — Original, 18 fl oz",
+          "offerUnitDescription": "One 18-fluid-ounce bottle of hand-dishwashing liquid; not a refill multipack.",
+          "priority": 4
+        },
+        {
+          "linkId": "dish-soap-amazon-us-b0773qwz7x",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0773QWZ7X",
+          "displayName": "Dawn Ultra Dishwashing Liquid Dish Soap, Original Scent, 28 oz",
+          "offerUnitDescription": "Retailer package as historically named: Dawn Ultra Dishwashing Liquid Dish Soap, Original Scent, 28 oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "dish-sponge",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "dish-sponge-amazon-us-b0043p0iak",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0043P0IAK",
+          "displayName": "Scotch-Brite Zero Scratch Scrub Sponge, 6 Count",
+          "offerUnitDescription": "Retailer package as historically named: Scotch-Brite Zero Scratch Scrub Sponge, 6 Count. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "dish-sponge-target-us-52893307",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52893307",
+          "displayName": "Scotch-Brite Odor Resist Non-Scratch Sponges - 3ct",
+          "offerUnitDescription": "Retailer package as historically named: Scotch-Brite Odor Resist Non-Scratch Sponges - 3ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "dish-sponge-target-us-76165591",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-76165591",
+          "displayName": "Scotch-Brite Zero-Scratch Scrub Sponges — 3 Count",
+          "offerUnitDescription": "One retail pack of three scrub sponges; equals three catalog sponge units.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "dish-towels",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "dish-towels-target-us-87710084",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87710084",
+          "displayName": "Figmint Dual-Sided Terry Kitchen Towel, Blue and Cream",
+          "offerUnitDescription": "One 28 by 18 inch cotton kitchen towel.",
+          "priority": 1
+        },
+        {
+          "linkId": "dish-towels-amazon-us-b09z2vgqmy",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B09Z2VGQMY",
+          "displayName": "Utopia Towels Cotton Kitchen Towels, 15 x 25 in, Black, 6 Pack",
+          "offerUnitDescription": "One pack of six 15 x 25 in towels; six catalog towels.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "electric-kettle",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "electric-kettle-target-us-94693673",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94693673",
+          "displayName": "Hamilton Beach 1.2L Glass Kettle",
+          "offerUnitDescription": "Retailer package as historically named: Hamilton Beach 1.2L Glass Kettle. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "electric-kettle-target-us-89182727",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89182727",
+          "displayName": "Chefman 1L Rapid-Boil Electric Kettle RJ11-10-GMRL — Black/Glass",
+          "offerUnitDescription": "One 1-liter glass electric kettle with powered base; 1500W, 120V.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "food-containers",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "food-containers-amazon-us-b079m8fptw",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B079M8FPTW",
+          "displayName": "Rubbermaid Brilliance Tritan Food Storage Containers, Set of 5",
+          "offerUnitDescription": "Retailer package as historically named: Rubbermaid Brilliance Tritan Food Storage Containers, Set of 5. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "food-containers-target-us-51097873",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-51097873",
+          "displayName": "Rubbermaid 10pc Brilliance Leak Proof Food Storage Containers",
+          "offerUnitDescription": "Retailer package as historically named: Rubbermaid 10pc Brilliance Leak Proof Food Storage Containers. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "ice-cube-trays",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "ice-cube-trays-target-us-94336483",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94336483",
+          "displayName": "Room Essentials Soft Release Ice Cube Tray with Lid - White",
+          "offerUnitDescription": "One covered ice-cube tray with 16 cavities; listed external dimensions 12.75 x 5 x 1.62 inches. The lid does not count as a second tray.",
+          "priority": 1
+        },
+        {
+          "linkId": "ice-cube-trays-target-us-82439027",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-82439027",
+          "displayName": "OXO Ice Cube Trays, Light Blue, 2 Pack",
+          "offerUnitDescription": "One retail pack of two ice cube trays. This covers two catalog trays.",
+          "priority": 2
+        },
+        {
+          "linkId": "ice-cube-trays-amazon-us-b08fblzjqt",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08FBLZJQT",
+          "displayName": "OXO Good Grips Ice Cube Tray",
+          "offerUnitDescription": "Retailer package as historically named: OXO Good Grips Ice Cube Tray. Confirm the selected size and included pieces before purchase.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "instant-pot",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "instant-pot-target-us-91821958",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91821958",
+          "displayName": "Aroma 6 Cup Rice Cooker with Outer Steam Tray Black",
+          "offerUnitDescription": "Retailer package as historically named: Aroma 6 Cup Rice Cooker with Outer Steam Tray Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "instant-pot-amazon-us-b004o83yvq",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B004O83YVQ",
+          "displayName": "Aroma 6-Cup (Cooked) Pot-Style Rice Cooker and Food Steamer, Black (ARC-743-1NGB)",
+          "offerUnitDescription": "One rice cooker with glass lid, steam tray, measuring cup and spatula; one catalog cooker.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "lunch-bag",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "lunch-bag-amazon-us-b078h9vrtz",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B078H9VRTZ",
+          "displayName": "PackIt Freezable Classic Lunch Box, Black",
+          "offerUnitDescription": "Retailer package as historically named: PackIt Freezable Classic Lunch Box, Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "lunch-bag-target-us-88941414",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88941414",
+          "displayName": "Packit Freezable Classic Lunch Box - Black",
+          "offerUnitDescription": "Retailer package as historically named: Packit Freezable Classic Lunch Box - Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "lunch-bag-target-us-94732551",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94732551",
+          "displayName": "PackIt Freezable Classic Lunch Box, Almond",
+          "offerUnitDescription": "One freezable lunch bag, approximately 10 x 4.5 x 8 inches open; integrated gel, no food containers included.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "microwave",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "microwave-target-us-94768087",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94768087",
+          "displayName": "BLACK+DECKER 0.7 cu ft Microwave Black",
+          "offerUnitDescription": "Retailer package as historically named: BLACK+DECKER 0.7 cu ft Microwave Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "microwave-amazon-us-b07hgh1kg6",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07HGH1KG6",
+          "displayName": "BLACK+DECKER EM720CB7 Digital Microwave, 0.7 cu ft, 700 W",
+          "offerUnitDescription": "One 0.7 cu ft countertop microwave; one catalog microwave.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "microwave-dishes",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "microwave-dishes-target-us-88142336",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88142336",
+          "displayName": "Corelle 16pc Winter Frost White Dinnerware Set",
+          "offerUnitDescription": "One 16-piece dish set for four: four dinner plates, four appetizer plates, four 18 oz cereal bowls and four 10 oz small bowls.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "mini-fridge",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "mini-fridge-target-us-17304429",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-17304429",
+          "displayName": "Whirlpool 3.1 cu ft Mini Refrigerator Stainless Steel WH31S1E",
+          "offerUnitDescription": "Retailer package as historically named: Whirlpool 3.1 cu ft Mini Refrigerator Stainless Steel WH31S1E. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "mini-fridge-amazon-us-b01dzqi6w4",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01DZQI6W4",
+          "displayName": "BLACK+DECKER BCRK32B 3.2 cu ft Compact Refrigerator, Black, Energy Star",
+          "offerUnitDescription": "One 3.2 cu ft compact refrigerator; one catalog mini fridge.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "mixing-bowls",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "mixing-bowls-target-us-87707279",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87707279",
+          "displayName": "3pc Stainless Steel Non-Slip Mixing Bowls Silver - Figmint",
+          "offerUnitDescription": "Retailer package as historically named: 3pc Stainless Steel Non-Slip Mixing Bowls Silver - Figmint. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "mixing-bowls-target-us-76341875",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-76341875",
+          "displayName": "OXO 3pc Plastic Mixing Bowl Set - Black Handles",
+          "offerUnitDescription": "One nesting set of three mixing bowls: 1.5, 3 and 5 quart; no lids.",
+          "priority": 2
+        },
+        {
+          "linkId": "mixing-bowls-amazon-us-b007u256cs",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B007U256CS",
+          "displayName": "OXO Good Grips 3-Piece Plastic Mixing Bowl Set, White/Black (1.5, 3, 5 qt)",
+          "offerUnitDescription": "One nesting set of three bowls (1.5, 3 and 5 qt); one catalog bowl set.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "mugs",
+      "itemVersion": 2,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "mugs-amazon-us-b01hefc8vw",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B083JTM5GD",
+          "displayName": "Sweese 15 oz Mug with Infuser & Lid, Black",
+          "offerUnitDescription": "One 15 oz mug with infuser and lid. Order two for the default quantity.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "napkins",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "napkins-target-us-75668384",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-75668384",
+          "displayName": "Bounty Napkins White - 400ct",
+          "offerUnitDescription": "One 400-count pack of 2-ply paper napkins.",
+          "priority": 1
+        },
+        {
+          "linkId": "napkins-amazon-us-b01n9h1v2o",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01N9H1V2O",
+          "displayName": "Bounty Paper Napkins, White, 200 Count",
+          "offerUnitDescription": "One 200-count pack of 2-ply napkins; one catalog package.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "paper-bowls",
+      "itemVersion": 2,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "paper-bowls-target-us-75666859",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-75666859",
+          "displayName": "Dots Paper Bowl - 12oz/40ct - up&up",
+          "offerUnitDescription": "One 40-count pack of 12 oz paper bowls.",
+          "priority": 1
+        },
+        {
+          "linkId": "paper-bowls-target-us-14766348",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14766348",
+          "displayName": "Dixie Ultra Dinner Paper Bowls — 25 Count, 20 oz",
+          "offerUnitDescription": "One retail package of twenty-five 20-ounce paper bowls; one catalog package.",
+          "priority": 2
+        },
+        {
+          "linkId": "paper-bowls-amazon-us-b0frnd2cqc",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0FRND2CQC",
+          "displayName": "Dixie Ultra Large Paper Bowls, 20 oz, 25 Count",
+          "offerUnitDescription": "One pack of twenty-five 20 oz paper bowls; one catalog package.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "paper-plates",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "paper-plates-amazon-us-b099bwgzbp",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B099BWGZBP",
+          "displayName": "Dixie Ultra 10 Inch Paper Plates, 172 Count",
+          "offerUnitDescription": "Retailer package as historically named: Dixie Ultra 10 Inch Paper Plates, 172 Count. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "paper-plates-target-us-17424474",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-17424474",
+          "displayName": "Dixie Ultra 10 1/16 inch Paper Plates - 64ct",
+          "offerUnitDescription": "Retailer package as historically named: Dixie Ultra 10 1/16 inch Paper Plates - 64ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "paper-plates-target-us-14045562",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14045562",
+          "displayName": "Dixie Everyday Paper Plates — 86 Count, 10 1/16 in",
+          "offerUnitDescription": "Selected offer is one 86-plate pack, approximately 10 1/16 inches; generic description incorrectly says 150.",
+          "priority": 3
+        },
+        {
+          "linkId": "paper-plates-target-us-15296608",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-15296608",
+          "displayName": "Dixie Everyday 10 1/16-inch Paper Plates, 150 count",
+          "offerUnitDescription": "One package of 150 paper dinner plates, 10 1/16 inches each; one catalog pack.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "paper-towels",
+      "itemVersion": 2,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "paper-towels-amazon-us-b07mhjfrbj",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07MHJFRBJ",
+          "displayName": "Bounty Quick Size Paper Towels, White, 8 Family Rolls",
+          "offerUnitDescription": "Retailer package as historically named: Bounty Quick Size Paper Towels, White, 8 Family Rolls. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "paper-towels-target-us-53274278",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-53274278",
+          "displayName": "Bounty Select-A-Size Paper Towels - 6 Triple Rolls - 2-Ply",
+          "offerUnitDescription": "Retailer package as historically named: Bounty Select-A-Size Paper Towels - 6 Triple Rolls - 2-Ply. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "paper-towels-target-us-87450176",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87450176",
+          "displayName": "Bounty Select-A-Size Paper Towels — 4 Triple Rolls",
+          "offerUnitDescription": "Four physical rolls, 123 two-ply sheets each (492 total); count four catalog rolls, not twelve equivalent rolls.",
+          "priority": 3
+        },
+        {
+          "linkId": "paper-towels-target-us-90007098",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90007098",
+          "displayName": "Bounty Essentials Select-A-Size Paper Towels — 2 Triple Rolls",
+          "offerUnitDescription": "Two physical rolls, 162 two-ply sheets per roll (324 total); count two catalog rolls, not six equivalent rolls.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "plastic-wrap",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "plastic-wrap-target-us-89299589",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89299589",
+          "displayName": "Glad Cling Wrap - 300 sq ft",
+          "offerUnitDescription": "Retailer package as historically named: Glad Cling Wrap - 300 sq ft. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "plastic-wrap-target-us-52994085",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52994085",
+          "displayName": "Reynolds Kitchens Quick Cut Plastic Wrap, 225 sq ft",
+          "offerUnitDescription": "One 225-square-foot roll, 12 inches wide, in a slide-cutter dispenser; one catalog roll.",
+          "priority": 2
+        },
+        {
+          "linkId": "plastic-wrap-amazon-us-b07wd9pf7t",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07WD9PF7T",
+          "displayName": "Reynolds Kitchens Quick Cut Plastic Wrap with Slide Cutter, 225 sq ft",
+          "offerUnitDescription": "One 225 sq ft roll in a slide-cutter box; one catalog roll.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "reusable-ice-pack",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "reusable-ice-pack-target-us-94989649",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94989649",
+          "displayName": "OXO Prep and Go Ice Pack Set",
+          "offerUnitDescription": "Retailer package as historically named: OXO Prep and Go Ice Pack Set. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "reusable-ice-pack-target-us-53295245",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-53295245",
+          "displayName": "Bentgo Ice Lunch Chillers Ultra-Thin Ice Packs - Blue 4pk",
+          "offerUnitDescription": "One retail pack of four reusable food-cooling ice packs; catalog quantity is four individual ice packs, not one.",
+          "priority": 2
+        },
+        {
+          "linkId": "reusable-ice-pack-amazon-us-b011soccyi",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B011SOCCYI",
+          "displayName": "Bentgo Chillers Slim Reusable Ice Packs, Gray, 4-Pack",
+          "offerUnitDescription": "One 4-pack of slim food-cooling ice packs; four catalog ice packs.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "sharp-knife",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "snacks",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "toaster",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "toaster-target-us-52062134",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52062134",
+          "displayName": "Hamilton Beach 2 Slice Toaster - Stainless Steel",
+          "offerUnitDescription": "Retailer package as historically named: Hamilton Beach 2 Slice Toaster - Stainless Steel. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "toaster-target-us-94987828",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94987828",
+          "displayName": "Dash Clear View Toaster - Black",
+          "offerUnitDescription": "One countertop toaster with clear-view window and seven browning levels; no toaster-oven cavity.",
+          "priority": 2
+        },
+        {
+          "linkId": "toaster-amazon-us-b09g24yvng",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B09G24YVNG",
+          "displayName": "Hamilton Beach 2-Slice Extra-Wide Slot Toaster, Stainless Steel (22794)",
+          "offerUnitDescription": "One 2-slice toaster; one catalog toaster.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "travel-mug",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "travel-mug-target-us-81919566",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81919566",
+          "displayName": "Contigo SNAPSEAL Mug, 20 oz, Licorice",
+          "offerUnitDescription": "One 20 oz insulated stainless steel travel mug with a SNAPSEAL lid. This is the smaller Licorice variant.",
+          "priority": 1
+        },
+        {
+          "linkId": "travel-mug-target-us-81919559",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81919559",
+          "displayName": "Contigo 24oz SnapSeal Stainless Steel Travel Mug with Grip Blue Corn",
+          "offerUnitDescription": "Retailer package as historically named: Contigo 24oz SnapSeal Stainless Steel Travel Mug with Grip Blue Corn. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "travel-mug-target-us-52642681",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52642681",
+          "displayName": "Zojirushi 16 oz Stainless Steel Travel Mug SM-KHE48 - Smoky Blue",
+          "offerUnitDescription": "One 16 oz travel mug with locking flip-top lid; selected variant TCIN 50409140.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "utensils",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "utensils-amazon-us-b06xk6pxx8",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B06XK6PXX8",
+          "displayName": "LIANYU 20 Piece Silverware Flatware Cutlery Set, Service for 4",
+          "offerUnitDescription": "Retailer package as historically named: LIANYU 20 Piece Silverware Flatware Cutlery Set, Service for 4. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "utensils-target-us-14901073",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14901073",
+          "displayName": "20pc Teagan Flatware Silver - Room Essentials",
+          "offerUnitDescription": "Retailer package as historically named: 20pc Teagan Flatware Silver - Room Essentials. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "water-bottle",
+      "itemVersion": 6,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "water-bottle-target-us-83522375",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-83522375",
+          "displayName": "Owala 24oz FreeSip Stainless Steel Water Bottle - Sleek",
+          "offerUnitDescription": "Retailer package as historically named: Owala 24oz FreeSip Stainless Steel Water Bottle - Sleek. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "water-bottle-target-us-91025668",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91025668",
+          "displayName": "Owala FreeSip Stainless Steel Water Bottle, 24 oz, Due North",
+          "offerUnitDescription": "One 24-fl-oz insulated bottle with FreeSip lid and straw; not a multipack.",
+          "priority": 2
+        },
+        {
+          "linkId": "water-bottle-amazon-us-b085dtzqnz",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B085DTZQNZ",
+          "displayName": "Owala FreeSip Insulated Stainless Steel Water Bottle, 24 oz, Very, Very Dark",
+          "offerUnitDescription": "One 24 oz insulated bottle; one catalog bottle.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "water-filter",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "water-filter-target-us-87765946",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87765946",
+          "displayName": "Brita Water Filter 6-Cup Denali Water Pitcher Dispenser with Standard Water Filter - White",
+          "offerUnitDescription": "Retailer package as historically named: Brita Water Filter 6-Cup Denali Water Pitcher Dispenser with Standard Water Filter - White. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "water-filter-amazon-us-b01g4nl2rq",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01G4NL2RQ",
+          "displayName": "Brita Small 6-Cup Denali Water Filter Pitcher with 1 Standard Filter, White",
+          "offerUnitDescription": "One 6-cup pitcher with one Standard filter; one catalog pitcher.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "ziploc-bags",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "ziploc-bags-target-us-12971766",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-12971766",
+          "displayName": "Ziploc Slider Gallon Food Storage Bags for Meal Prep - 32ct",
+          "offerUnitDescription": "Retailer package as historically named: Ziploc Slider Gallon Food Storage Bags for Meal Prep - 32ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "ziploc-bags-target-us-15266087",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-15266087",
+          "displayName": "Ziploc Slider Gallon Freezer Bags, 28 count",
+          "offerUnitDescription": "One box of 28 gallon-size slider freezer bags; one catalog package, not 28 packages.",
+          "priority": 2
+        },
+        {
+          "linkId": "ziploc-bags-amazon-us-b00rbq0g2i",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00RBQ0G2I",
+          "displayName": "Ziploc Slider Stand-and-Fill Gallon Storage Bags, 32 Count",
+          "offerUnitDescription": "One box of 32 gallon slider bags; one catalog package.",
+          "priority": 3
+        }
+      ]
+    }
+  ]
+}

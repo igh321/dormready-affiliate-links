@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 2,
+  "categoryId": "health_safety",
+  "affiliateRevision": 24,
+  "catalogRevision": 18,
+  "items": [
+    {
+      "itemId": "air-purifier",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "air-purifier-amazon-us-b09gtrvjqm",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B09GTRVJQM",
+          "displayName": "LEVOIT Core Mini-P Air Purifier - White",
+          "offerUnitDescription": "Retailer package as historically named: LEVOIT Core Mini-P Air Purifier - White. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "air-purifier-target-us-88415495",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-88415495",
+          "displayName": "Levoit Core Mini Air Purifier Gray",
+          "offerUnitDescription": "Retailer package as historically named: Levoit Core Mini Air Purifier Gray. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "air-purifier-target-us-81910071",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81910071",
+          "displayName": "Levoit Core 300-P Air Purifier — White",
+          "offerUnitDescription": "One air purifier with included filter; remove filter packaging before use. Replacement filters are a separate recurring purchase.",
+          "priority": 3
+        },
+        {
+          "linkId": "air-purifier-target-us-91920668",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91920668",
+          "displayName": "Blueair Blue Pure 511i Max Air Purifier",
+          "offerUnitDescription": "One 511i Max purifier with filter; subsequent replacement filters are extra.",
+          "priority": 4
+        },
+        {
+          "linkId": "air-purifier-target-us-94577173",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94577173",
+          "displayName": "Honeywell Allergen Plus True HEPA Tabletop Air Purifier — Black HPA120",
+          "offerUnitDescription": "One tabletop purifier with filtration assembly; replacement filters are a separate purchase.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "allergy-medicine",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "antacid",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "band-aids",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "band-aids-target-us-14796602",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14796602",
+          "displayName": "Band-Aid Flexible Fabric - 100ct",
+          "offerUnitDescription": "Retailer package as historically named: Band-Aid Flexible Fabric - 100ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "band-aids-amazon-us-b00006idl6",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00006IDL6",
+          "displayName": "Band-Aid Brand Flexible Fabric Sterile Adhesive Bandages 100 ct",
+          "offerUnitDescription": "Retailer package as historically named: Band-Aid Brand Flexible Fabric Sterile Adhesive Bandages 100 ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "band-aids-target-us-10992825",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-10992825",
+          "displayName": "Nexcare Waterproof Clear Bandages — Assorted, 50ct",
+          "offerUnitDescription": "One box of 50 assorted waterproof clear adhesive bandages; one catalog retail package.",
+          "priority": 3
+        },
+        {
+          "linkId": "band-aids-target-us-93163200",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93163200",
+          "displayName": "Nexcare Waterproof Cushioned Bandages — Knee and Elbow, 8ct",
+          "offerUnitDescription": "One box of eight cushioned knee/elbow-size waterproof bandages; not an assorted 20-count box.",
+          "priority": 4
+        },
+        {
+          "linkId": "band-aids-target-us-93477046",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93477046",
+          "displayName": "Band-Aid Flexible Fabric Tie-Dye Bandages — Assorted, 100ct",
+          "offerUnitDescription": "One 100-count box of assorted-size flexible fabric bandages; not 100 individual catalog packages.",
+          "priority": 5
+        }
+      ]
+    },
+    {
+      "itemId": "cold-medicine",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "cough-drops",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "emergency-whistle",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "emergency-whistle-target-us-90099634",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90099634",
+          "displayName": "Sabre Personal Alarm Black",
+          "offerUnitDescription": "Retailer package as historically named: Sabre Personal Alarm Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "emergency-whistle-amazon-us-b00bd4yvxy",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00BD4YVXY",
+          "displayName": "SABRE Personal Alarm with Key Ring, 120 dB, Black",
+          "offerUnitDescription": "One personal alarm with key ring; one catalog alarm.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "first-aid-kit",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "first-aid-kit-target-us-84981786",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-84981786",
+          "displayName": "Band-Aid First Aid Kit - 160ct",
+          "offerUnitDescription": "Retailer package as historically named: Band-Aid First Aid Kit - 160ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "first-aid-kit-amazon-us-b000069eya",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B000069EYA",
+          "displayName": "First Aid Only 298-Piece All-Purpose First Aid Kit",
+          "offerUnitDescription": "One all-purpose first aid kit (298 pieces) in a compact pouch.",
+          "priority": 2
+        },
+        {
+          "linkId": "first-aid-kit-target-us-76151993",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-76151993",
+          "displayName": "Welly Kids' Quick Fix Travel First Aid Kit, Multicolor, 24 Count",
+          "offerUnitDescription": "One reusable tin with 18 fabric bandages, 3 triple-antibiotic packets and 3 cleansing wipes, 24 contents in total.",
+          "priority": 3
+        },
+        {
+          "linkId": "first-aid-kit-target-us-78643359",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-78643359",
+          "displayName": "Welly First Aid Kit — 130ct",
+          "offerUnitDescription": "One reusable tin sold as a 130-count kit, with assorted bandages, non-stick pads, tape, wipes, topical medicines and ibuprofen. Manufacturer counting groups 16 ibuprofen tablets as one set; do not treat 130 as 130 equivalent supplies.",
+          "priority": 4
+        },
+        {
+          "linkId": "first-aid-kit-target-us-87575769",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87575769",
+          "displayName": "Johnson & Johnson / Band-Aid Travel Ready First Aid Kit — 80ct",
+          "offerUnitDescription": "One 80-piece travel kit with bandages, dressings, wipes, topical antibiotic/pain-relief cream and acetaminophen caplets; not an empty case.",
+          "priority": 5
+        },
+        {
+          "linkId": "first-aid-kit-target-us-94500909",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-94500909",
+          "displayName": "First Aid Only Pac-Kit Watertight Explorer 3 — 103pc",
+          "offerUnitDescription": "One 103-piece first-aid kit in a water-resistant outer pouch; includes dressings, tools, topical preparations and ibuprofen. The page disagrees on whether one or two inner watertight pouches are supplied.",
+          "priority": 6
+        }
+      ]
+    },
+    {
+      "itemId": "hand-sanitizer",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hand-sanitizer-target-us-14765677",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-14765677",
+          "displayName": "Purell Refreshing Hand Sanitizer Pump - 8 fl oz",
+          "offerUnitDescription": "Retailer package as historically named: Purell Refreshing Hand Sanitizer Pump - 8 fl oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "hand-sanitizer-amazon-us-b01g1kp8c2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01G1KP8C2",
+          "displayName": "PURELL SINGLES Advanced Hand Sanitizer Gel, Fragrance Free, 125 Single-Use Packets",
+          "offerUnitDescription": "125 single-use travel-size gel packets, not one bottle.",
+          "priority": 2
+        },
+        {
+          "linkId": "hand-sanitizer-target-us-52735068",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52735068",
+          "displayName": "Purell Advanced Naturals Hand Sanitizer — Citrus, 8 fl oz Pump",
+          "offerUnitDescription": "One 8 fl oz pump bottle; not the 2 fl oz or 24 fl oz variant.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "hot-cold-pack",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "hot-cold-pack-target-us-51925672",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-51925672",
+          "displayName": "Hot+Cold Gel Bead Compress - up&up",
+          "offerUnitDescription": "Retailer package as historically named: Hot+Cold Gel Bead Compress - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        }
+      ]
+    },
+    {
+      "itemId": "insect-repellent",
+      "itemVersion": 3,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "insect-repellent-target-us-90414339",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-90414339",
+          "displayName": "OFF! Adults and Kids Mosquito Repellent Picaridin Bug Spray - 5oz",
+          "offerUnitDescription": "Retailer package as historically named: OFF! Adults and Kids Mosquito Repellent Picaridin Bug Spray - 5oz. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "insect-repellent-target-us-79859637",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-79859637",
+          "displayName": "Murphy’s Lemon Eucalyptus Bug Spray — 4 fl oz",
+          "offerUnitDescription": "One 4 fl oz pump-spray bottle; not a multipack.",
+          "priority": 2
+        },
+        {
+          "linkId": "insect-repellent-target-us-86882236",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-86882236",
+          "displayName": "OFF! Clean Feel Picaridin Insect & Mosquito Repellent — 5 oz",
+          "offerUnitDescription": "One 5 oz aerosol can containing 20% picaridin; not a two-can pack.",
+          "priority": 3
+        },
+        {
+          "linkId": "insect-repellent-amazon-us-b07n9j3p7k",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07N9J3P7K",
+          "displayName": "OFF! FamilyCare Picaridin Insect & Mosquito Repellent Aerosol, 5 oz",
+          "offerUnitDescription": "One 5 oz aerosol can; one catalog repellent.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "melatonin",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "pain-reliever",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "pepper-spray",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "prescription-meds",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "thermometer",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    },
+    {
+      "itemId": "tissues",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "tissues-target-us-76342695",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-76342695",
+          "displayName": "Puffs Plus Lotion Facial Tissue - 4pk/288ct",
+          "offerUnitDescription": "Retailer package as historically named: Puffs Plus Lotion Facial Tissue - 4pk/288ct. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "tissues-amazon-us-b0ctd2xlx5",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0CTD2XLX5",
+          "displayName": "Kleenex Trusted Care Facial Tissues, 8 Boxes of 200",
+          "offerUnitDescription": "Eight boxes of 200 tissues each, 1,600 tissues total.",
+          "priority": 2
+        },
+        {
+          "linkId": "tissues-target-us-12964742",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-12964742",
+          "displayName": "up&up Ultra Soft 3-Ply Facial Tissues — Rectangle, 110ct",
+          "offerUnitDescription": "One rectangular box containing 110 three-ply tissues; not the four-box option.",
+          "priority": 3
+        },
+        {
+          "linkId": "tissues-target-us-95077222",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-95077222",
+          "displayName": "Kleenex Ultra Soft Snap & Go Facial Tissues — 25ct",
+          "offerUnitDescription": "One portable pack of 25 three-ply tissues; not a four-pack. Dispenser is not designed to be refilled.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "vitamins",
+      "itemVersion": 2,
+      "availability": "unavailable",
+      "links": []
+    }
+  ]
+}

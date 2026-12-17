@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 2,
+  "affiliateRevision": 24,
+  "catalogRevision": 18,
+  "files": {
+    "bath_personal_care.json": {
+      "bytes": 67878,
+      "sha256": "f69c486924b254ac413c7d25ac5c5ba83a5ee335e71b05a6299987784a783d88"
+    },
+    "bedding_sleep.json": {
+      "bytes": 27299,
+      "sha256": "022b5253cfd68a2e9bde46116e0ecac3cf6385adcc6aac3d01b569ebde845082"
+    },
+    "clothing_laundry.json": {
+      "bytes": 35527,
+      "sha256": "fa6640ba832c8e6c698786796fea24f5f3437fd3db647b3ca0b5b20ac2a00798"
+    },
+    "decor_storage.json": {
+      "bytes": 31982,
+      "sha256": "e9601ca4f0e760e4afb83985dab50004488f0f9de677a82bf4cc92f96126fd04"
+    },
+    "electronics_tech.json": {
+      "bytes": 41223,
+      "sha256": "cb7c5bb7566a0fc73e1af7d5f575fc80d9c9f631a60e6b7d2a1d33dfbda8c086"
+    },
+    "health_safety.json": {
+      "bytes": 15763,
+      "sha256": "29b54ee498bc844d6a6180902846ef9309c0cf7414ce56288ca6f1e2554e48c3"
+    },
+    "kitchen_dining.json": {
+      "bytes": 43826,
+      "sha256": "9121ad4351bdd3fe6aaeab56a633621661d7a25c98095bdfe71a8600f43e61fe"
+    },
+    "other_essentials.json": {
+      "bytes": 49873,
+      "sha256": "5feb9b6d9a2bbb34fbc7be62e8a75c3a5991dc00577d682c0e6514f4abdfaa44"
+    },
+    "school_supplies.json": {
+      "bytes": 40321,
+      "sha256": "2e4f67ca8c672492a69c43b6a0734bb2b8023170953f1942a63f55803915a404"
+    }
+  }
+}

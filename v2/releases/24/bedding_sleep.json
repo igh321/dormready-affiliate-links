@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 2,
+  "categoryId": "bedding_sleep",
+  "affiliateRevision": 24,
+  "catalogRevision": 18,
+  "items": [
+    {
+      "itemId": "alarm-clock",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "alarm-clock-amazon-us-b08x4z711j",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08X4Z711J",
+          "displayName": "Sharp Digital Alarm Clock with 2 AMP USB Charging Port",
+          "offerUnitDescription": "Retailer package as historically named: Sharp Digital Alarm Clock with 2 AMP USB Charging Port. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "alarm-clock-target-us-91791729",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-91791729",
+          "displayName": "Sharp Digital Dual Alarm Clock with A/C USB Charge Ports Black",
+          "offerUnitDescription": "Retailer package as historically named: Sharp Digital Dual Alarm Clock with A/C USB Charge Ports Black. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "backrest-pillow",
+      "itemVersion": 1,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "backrest-pillow-walmart-us-133676874",
+          "retailer": "walmart",
+          "market": "US",
+          "url": "https://www.walmart.com/ip/133676874",
+          "displayName": "Nestl Backrest Reading Pillow - Medium Dark Gray",
+          "offerUnitDescription": "One Nestl Medium backrest reading pillow with arms in Dark Gray, approximately 17 inches high by 14 inches wide, filled with shredded memory foam and supplied with a removable machine-washable cover; not a multipack.",
+          "priority": 1
+        },
+        {
+          "linkId": "backrest-pillow-amazon-us-b07vwc1b49",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07VWC1B49",
+          "displayName": "Nestl Shredded Memory Foam Reading Pillow, Standard 18-inch, Dark Grey",
+          "offerUnitDescription": "One backrest reading pillow with arms and removable washable cover; one catalog pillow.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "bed-risers",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "bed-risers-amazon-us-b073wfcv1l",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B073WFCV1L",
+          "displayName": "Utopia Bedding Adjustable Bed Risers, Black, Set of 4",
+          "offerUnitDescription": "Four adjustable risers; each is a tall and a short piece that stack to raise the bed 3, 5 or 8 inches.",
+          "priority": 1
+        },
+        {
+          "linkId": "bed-risers-target-us-93145399",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93145399",
+          "displayName": "Bed Risers 4pk - Brightroom",
+          "offerUnitDescription": "Retailer package as historically named: Bed Risers 4pk - Brightroom. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "bed-shelf",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "bed-shelf-target-us-1010405670",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1010405670",
+          "displayName": "Wonder Bedside Shelf, Floating Nightstand & Caddy Organizer",
+          "offerUnitDescription": "Retailer package as historically named: Wonder Bedside Shelf, Floating Nightstand & Caddy Organizer. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "bed-shelf-amazon-us-b01n9rpzzy",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01N9RPZZY",
+          "displayName": "BedShelfie Bedside Shelf for Bunk Bed and Loft Bed",
+          "offerUnitDescription": "Retailer package as historically named: BedShelfie Bedside Shelf for Bunk Bed and Loft Bed. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "body-pillow",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "body-pillow-amazon-us-b01fxroxfw",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01FXROXFW",
+          "displayName": "Utopia Bedding Full Body Pillow, 20 x 54 Inch",
+          "offerUnitDescription": "Retailer package as historically named: Utopia Bedding Full Body Pillow, 20 x 54 Inch. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "body-pillow-target-us-52291074",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-52291074",
+          "displayName": "Body Pillow White - Room Essentials",
+          "offerUnitDescription": "Retailer package as historically named: Body Pillow White - Room Essentials. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "body-pillow-target-us-80516537",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-80516537",
+          "displayName": "Coop Sleep Goods Original Adjustable Body Pillow, 20 x 54 in",
+          "offerUnitDescription": "One 20 x 54 inch body pillow with adjustable fill and washable cover; separate decorative pillowcase is not stated to be included.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "comforter",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "comforter-amazon-us-b0d145689d",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0D145689D",
+          "displayName": "Bedsure Twin/Twin XL Comforter Set, Emerald Green",
+          "offerUnitDescription": "One Twin/Twin XL comforter set; the selected color is Emerald Green.",
+          "priority": 1
+        },
+        {
+          "linkId": "comforter-target-us-53402373",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-53402373",
+          "displayName": "Twin/Twin XL All Season Comforter Insert White - Room Essentials",
+          "offerUnitDescription": "Retailer package as historically named: Twin/Twin XL All Season Comforter Insert White - Room Essentials. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "comforter-target-us-1012774067",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1012774067",
+          "displayName": "Sweet Home Collection 7PC Campus Ready Dorm Twin XL Bedding Bundle, White",
+          "offerUnitDescription": "One mixed seven-piece bedding bundle, not seven comforters; prior source lists comforter, fitted sheet, flat sheet, two pillowcases and two pillows.",
+          "priority": 3
+        },
+        {
+          "linkId": "comforter-target-us-80725324",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-80725324",
+          "displayName": "Bare Home All-Season Comforter Set, Twin/Twin XL, White",
+          "offerUnitDescription": "One 66 x 92 inch comforter plus one 20 x 26 inch sham; two retail pieces but only one catalog comforter.",
+          "priority": 4
+        }
+      ]
+    },
+    {
+      "itemId": "duvet-cover",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "duvet-cover-amazon-us-b08cxhk2jt",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08CXHK2JT",
+          "displayName": "Bedsure Cotton Waffle Duvet Cover, Twin 68 x 90",
+          "offerUnitDescription": "Retailer package as historically named: Bedsure Cotton Waffle Duvet Cover, Twin 68 x 90. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "duvet-cover-target-us-85261540",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-85261540",
+          "displayName": "Twin/Twin Extra Long Cotton Woven Stripe Duvet Cover & Sham Set White/Light Gray - Threshold",
+          "offerUnitDescription": "Retailer package as historically named: Twin/Twin Extra Long Cotton Woven Stripe Duvet Cover & Sham Set White/Light Gray - Threshold. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "earplugs",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "earplugs-amazon-us-b0051u7w32",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0051U7W32",
+          "displayName": "Mack's Ultra Soft Foam Earplugs, 50 Pair",
+          "offerUnitDescription": "Retailer package as historically named: Mack's Ultra Soft Foam Earplugs, 50 Pair. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "earplugs-target-us-1001189797",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-1001189797",
+          "displayName": "Mack's Ultra Soft Foam Ear Plugs, Noise Reduction Ear Protection, 20 Count",
+          "offerUnitDescription": "Retailer package as historically named: Mack's Ultra Soft Foam Ear Plugs, Noise Reduction Ear Protection, 20 Count. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "eye-mask",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "eye-mask-amazon-us-b07kc5dwcc",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07KC5DWCC",
+          "displayName": "MZOO Luxury Sleep Eye Mask, 3D Contoured",
+          "offerUnitDescription": "Retailer package as historically named: MZOO Luxury Sleep Eye Mask, 3D Contoured. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "eye-mask-target-us-81063096",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81063096",
+          "displayName": "Sleep Eye Mask - up&up",
+          "offerUnitDescription": "Retailer package as historically named: Sleep Eye Mask - up&up. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    },
+    {
+      "itemId": "mattress-protector",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "mattress-protector-amazon-us-b003pwngk6",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B003PWNGK6",
+          "displayName": "SafeRest Twin XL Waterproof Mattress Protector",
+          "offerUnitDescription": "Retailer package as historically named: SafeRest Twin XL Waterproof Mattress Protector. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "mattress-protector-target-us-84638741",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-84638741",
+          "displayName": "Twin/Twin XL Waterproof Fitted Mattress Protector - Room Essentials",
+          "offerUnitDescription": "Retailer package as historically named: Twin/Twin XL Waterproof Fitted Mattress Protector - Room Essentials. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "mattress-protector-target-us-80516500",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-80516500",
+          "displayName": "Coop Ultra Tech Waterproof Mattress Protector — Twin XL",
+          "offerUnitDescription": "One fitted Twin XL mattress protector for a 39 x 80 inch mattress; not a topper or a full zippered encasement.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "mattress-topper",
+      "itemVersion": 6,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "mattress-topper-target-us-87239732",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87239732",
+          "displayName": "Twin XL 2\" Cool Touch Memory Foam Mattress Topper - Threshold",
+          "offerUnitDescription": "One Twin XL 2-inch memory foam mattress topper with a removable, machine-washable jersey cover.",
+          "priority": 1
+        },
+        {
+          "linkId": "mattress-topper-target-us-93375296",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93375296",
+          "displayName": "ViscoSoft Select High Density Memory Foam Mattress Topper - 3-inch Twin XL",
+          "offerUnitDescription": "One 3-inch foam topper with removable cover and securing straps; listed size 38 x 79 inches. This is smaller than a nominal 39 x 80-inch Twin XL mattress.",
+          "priority": 2
+        },
+        {
+          "linkId": "mattress-topper-amazon-us-b01msl0ua3",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01MSL0UA3",
+          "displayName": "ViscoSoft Select 3-Inch Memory Foam Mattress Topper, Twin XL",
+          "offerUnitDescription": "One 3-inch Twin XL foam topper with removable cover; one catalog topper.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "pillowcases-extra",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "pillowcases-extra-target-us-16929156",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-16929156",
+          "displayName": "Standard Microfiber Pillowcase Set White - Room Essentials",
+          "offerUnitDescription": "Retailer package as historically named: Standard Microfiber Pillowcase Set White - Room Essentials. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "pillowcases-extra-amazon-us-b0725wflmb",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0725WFLMB",
+          "displayName": "Bedsure Satin Pillowcase Set of 2, Queen 20 x 30, Silver Grey",
+          "offerUnitDescription": "Retailer package as historically named: Bedsure Satin Pillowcase Set of 2, Queen 20 x 30, Silver Grey. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "pillowcases-extra-target-us-16452821",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-16452821",
+          "displayName": "Room Essentials Microfiber Pillowcase Set — Standard, White, 2 pack",
+          "offerUnitDescription": "One pack of two 20 x 30 inch pillowcases; equals two individual catalog pillowcase units. Pillows are not included.",
+          "priority": 3
+        }
+      ]
+    },
+    {
+      "itemId": "pillows",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "pillows-amazon-us-b01lynw421",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01LYNW421",
+          "displayName": "Beckham Hotel Collection Standard/Queen Bed Pillows, Set of 2",
+          "offerUnitDescription": "Retailer package as historically named: Beckham Hotel Collection Standard/Queen Bed Pillows, Set of 2. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "pillows-target-us-87239699",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87239699",
+          "displayName": "Standard/Queen Medium Performance Bed Pillow - Threshold",
+          "offerUnitDescription": "Retailer package as historically named: Standard/Queen Medium Performance Bed Pillow - Threshold. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "pillows-target-us-84636722",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-84636722",
+          "displayName": "Room Essentials Firm/Extra Firm Bed Pillow — Standard/Queen, 1 pack",
+          "offerUnitDescription": "One Standard/Queen bed pillow; choose the 1-pack option, not the separate 2-pack.",
+          "priority": 3
+        },
+        {
+          "linkId": "cooling-pillows-amazon-us-b08dth86q2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B08DTH86Q2",
+          "displayName": "Utopia Bedding Queen Cooling Hotel Quality Gusseted Pillows, Set of 2",
+          "offerUnitDescription": "Retailer package as historically named: Utopia Bedding Queen Cooling Hotel Quality Gusseted Pillows, Set of 2. Confirm the selected size and included pieces before purchase.",
+          "priority": 4
+        },
+        {
+          "linkId": "cooling-pillows-target-us-87239682",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87239682",
+          "displayName": "Standard/Queen Medium Firm Cool Touch Memory Foam Bed Pillow - Threshold",
+          "offerUnitDescription": "Retailer package as historically named: Standard/Queen Medium Firm Cool Touch Memory Foam Bed Pillow - Threshold. Confirm the selected size and included pieces before purchase.",
+          "priority": 5
+        },
+        {
+          "linkId": "cooling-pillows-target-us-87062786",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-87062786",
+          "displayName": "Becky Cameron Cooling Gel Fiber Pillows — White, Standard, 2 pack",
+          "offerUnitDescription": "One two-pillow pack; catalog quantity is two individual pillows. Listed Standard, with dimensions 20 x 28 inches.",
+          "priority": 6
+        }
+      ]
+    },
+    {
+      "itemId": "throw-blanket",
+      "itemVersion": 6,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "throw-blanket-amazon-us-b0157t1zk2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0157T1ZK2",
+          "displayName": "Bedsure GentleSoft Fleece Throw Blanket, Grey 50 x 60",
+          "offerUnitDescription": "Retailer package as historically named: Bedsure GentleSoft Fleece Throw Blanket, Grey 50 x 60. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "heavy-blanket-amazon-us-b0158er0e6",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B0158ER0E6",
+          "displayName": "Bedsure Sherpa Fleece Blanket, Twin 60 x 80",
+          "offerUnitDescription": "Retailer package as historically named: Bedsure Sherpa Fleece Blanket, Twin 60 x 80. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "throw-blanket-target-us-95047831",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-95047831",
+          "displayName": "Threshold Microplush Bed Blanket, Twin/Twin XL, Dark Olive",
+          "offerUnitDescription": "One 66 by 92 inch dark olive midweight microplush bed blanket.",
+          "priority": 3
+        },
+        {
+          "linkId": "electric-blanket-target-us-93487051",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93487051",
+          "displayName": "Serta Twin Dream Soft Heated Blanket Gray",
+          "offerUnitDescription": "Retailer package as historically named: Serta Twin Dream Soft Heated Blanket Gray. Confirm the selected size and included pieces before purchase.",
+          "priority": 4
+        },
+        {
+          "linkId": "weighted-blanket-amazon-us-b073429dv2",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B073429DV2",
+          "displayName": "YnM 15 lb Weighted Blanket, 48 x 72, Dark Grey",
+          "offerUnitDescription": "Retailer package as historically named: YnM 15 lb Weighted Blanket, 48 x 72, Dark Grey. Confirm the selected size and included pieces before purchase.",
+          "priority": 5
+        },
+        {
+          "linkId": "weighted-blanket-target-us-83888835",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-83888835",
+          "displayName": "50x70 in 12lb Weighted Blanket Gray - Room Essentials",
+          "offerUnitDescription": "Retailer package as historically named: 50x70 in 12lb Weighted Blanket Gray - Room Essentials. Confirm the selected size and included pieces before purchase.",
+          "priority": 6
+        },
+        {
+          "linkId": "weighted-blanket-target-us-81246570",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-81246570",
+          "displayName": "DreamLab Plush Weighted Blanket with Removable Cover - Charcoal, 15 lb",
+          "offerUnitDescription": "One 48 x 72-inch, 15-pound weighted blanket insert plus one removable plush cover; not two blankets. Cover machine-washable; insert spot-clean.",
+          "priority": 7
+        }
+      ]
+    },
+    {
+      "itemId": "twin-xl-sheets",
+      "itemVersion": 5,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "twin-xl-sheets-amazon-us-b00q7oan50",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B00Q7OAN50",
+          "displayName": "Amazon Basics Twin XL Microfiber 3 Piece Sheet Set, Dark Gray",
+          "offerUnitDescription": "Retailer package as historically named: Amazon Basics Twin XL Microfiber 3 Piece Sheet Set, Dark Gray. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "twin-xl-sheets-target-us-53116546",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-53116546",
+          "displayName": "Twin/Twin XL Microfiber Sheet Set Gray - Room Essentials",
+          "offerUnitDescription": "Retailer package as historically named: Twin/Twin XL Microfiber Sheet Set Gray - Room Essentials. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        },
+        {
+          "linkId": "twin-xl-sheets-target-us-86410688",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-86410688",
+          "displayName": "Sweet Home Collection 4-Piece Microfiber Sheet Set, Twin XL, Aqua",
+          "offerUnitDescription": "One retail sheet set; prior report says one fitted sheet, one flat sheet and two pillowcases; confirm 39 x 80 inch fitted sheet.",
+          "priority": 3
+        },
+        {
+          "linkId": "flannel-sheets-amazon-us-b017uwsc14",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B017UWSC14",
+          "displayName": "Bare Home Flannel Sheet Set, 100% Cotton, Twin XL, Dark Blue",
+          "offerUnitDescription": "One Twin XL cotton flannel sheet set.",
+          "priority": 4
+        },
+        {
+          "linkId": "flannel-sheets-target-us-93327211",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-93327211",
+          "displayName": "Twin/Twin XL Ultra Soft Flannel Sheet Set Navy - Threshold",
+          "offerUnitDescription": "Retailer package as historically named: Twin/Twin XL Ultra Soft Flannel Sheet Set Navy - Threshold. Confirm the selected size and included pieces before purchase.",
+          "priority": 5
+        },
+        {
+          "linkId": "cooling-sheets-amazon-us-b07676jn98",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B07676JN98",
+          "displayName": "Hotel Sheets Direct Twin XL Bamboo-Derived Viscose Sheet Set",
+          "offerUnitDescription": "Retailer package as historically named: Hotel Sheets Direct Twin XL Bamboo-Derived Viscose Sheet Set. Confirm the selected size and included pieces before purchase.",
+          "priority": 6
+        },
+        {
+          "linkId": "cooling-sheets-target-us-89182515",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-89182515",
+          "displayName": "Twin/Twin XL 320 Thread Count Cool TENCEL Lyocell Sheet Set White - Threshold",
+          "offerUnitDescription": "Retailer package as historically named: Twin/Twin XL 320 Thread Count Cool TENCEL Lyocell Sheet Set White - Threshold. Confirm the selected size and included pieces before purchase.",
+          "priority": 7
+        }
+      ]
+    },
+    {
+      "itemId": "white-noise-machine",
+      "itemVersion": 4,
+      "availability": "available",
+      "links": [
+        {
+          "linkId": "white-noise-machine-amazon-us-b01d50rzqi",
+          "retailer": "amazon",
+          "market": "US",
+          "url": "https://www.amazon.com/dp/B01D50RZQI",
+          "displayName": "Yogasleep Rohm Portable White Noise Sound Machine",
+          "offerUnitDescription": "Retailer package as historically named: Yogasleep Rohm Portable White Noise Sound Machine. Confirm the selected size and included pieces before purchase.",
+          "priority": 1
+        },
+        {
+          "linkId": "white-noise-machine-target-us-79797659",
+          "retailer": "target",
+          "market": "US",
+          "url": "https://www.target.com/p/-/A-79797659",
+          "displayName": "Yogasleep Rohm Portable White Noise Sound Machine White",
+          "offerUnitDescription": "Retailer package as historically named: Yogasleep Rohm Portable White Noise Sound Machine White. Confirm the selected size and included pieces before purchase.",
+          "priority": 2
+        }
+      ]
+    }
+  ]
+}
